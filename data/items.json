@@ -146,6 +146,23 @@
    ]
   },
   {
+   "id": "b567d286b862",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "淀川河口域を考える会特集２０２６ ＪＦ大阪市漁協（北村英一郎組合長）は去る１１月２６日、大阪市内で「第９回淀川河口域を考える会」を開催した。将来に向けた大阪湾・淀川河口域の生物、環境、文化、観光、食について、漁業者をはじめ、研究者…",
+   "url": "https://www.suikei.co.jp/feature-news?feature_id=494",
+   "date": "2026-12-16T07:53:43+08:00",
+   "first_seen": "2026-12-16T07:53:43+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
    "id": "ef2ca589c7fa",
    "source_id": "fa",
    "source": "漁業署",
@@ -8537,88 +8554,88 @@
  ],
  "status": {
   "fa": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-16T07:51:56+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "tfrin": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 11,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 6,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -8632,84 +8649,84 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
    "count": 18,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "agriharvest": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "HTTP Error 429: Too Many Requests",
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "foodiedu": {
-   "ok": true,
+   "ok": false,
    "how": "html",
-   "count": 11,
+   "count": 0,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "fae": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "tfda": {
    "ok": false,
@@ -8730,28 +8747,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "welabar": {
-   "ok": true,
-   "how": "rss",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests",
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   },
   "tfif": {
    "ok": false,
@@ -8765,8 +8782,8 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T07:17:57+08:00"
+   "at": "2026-12-16T07:53:43+08:00"
   }
  },
- "updated": "2026-12-16T07:51:56+08:00"
+ "updated": "2026-12-16T07:53:43+08:00"
 }
