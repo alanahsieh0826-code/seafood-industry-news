@@ -1,6 +1,513 @@
 {
  "items": [
   {
+   "id": "78524144cd27",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【評審團大獎】讓消費者成為產業進步的推手！里仁將飲食教育融入零售經營 以「永續選食力」為飲食信任扎根",
+   "url": "https://www.foodnext.net/life/education/paper/6971217630",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "食育"
+   ]
+  },
+  {
+   "id": "026522d30ffd",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【十大保健食品及消費者喜愛大獎】 從傳統素材再開發到複方設計！2026年度十大保健食品呼應腸道健康、代謝管理與健康老化趨勢",
+   "url": "https://www.foodnext.net/life/health2/paper/6731217654",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "f91637c8d137",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【十大美味新品及消費者喜愛大獎】營養強化、蔬食升級、經典風味再造！2026年度十大美味新品揭示食品價值升級策略",
+   "url": "https://www.foodnext.net/news/industry/paper/6591217678",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "bb7817bde6ce",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "地方農產如何突破產季與規格限制？從食品加工到跨域合作 把在地食材做成長銷商品",
+   "url": "https://www.foodnext.net/news/newstrack/paper/6351217692",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "6fcb984b5b23",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "有流量就夠了嗎？品牌社群行銷如何從追曝光走向經營長期關係？",
+   "url": "https://www.foodnext.net/news/newstrack/paper/6111217711",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "37c093418772",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "超高齡社會如何改變食品設計？從營養、質地到飲食樂趣 重新思考高齡者的餐桌需求",
+   "url": "https://www.foodnext.net/news/industry/paper/6731217759",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "e26cfe78ec4c",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "餐飲業不能再靠人撐！從經驗標準化到科技導入 重新設計下一代營運模式",
+   "url": "https://www.foodnext.net/news/industry/paper/6351217797",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "6a648473ad56",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "健康需求如何改變日常食品？從營養強化到傳統食養 如何讓健康融入日常飲食？",
+   "url": "https://www.foodnext.net/life/health2/paper/6971217830",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "d50f44d49312",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "飲食產業的價值不只在餐桌上！從企業到大學 如何運用核心專業回應社會需求？",
+   "url": "https://www.foodnext.net/news/industry/paper/6731217854",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "4388e32ebb21",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月16日 05:00 投稿 2026年12月16日 05:00 投稿 「川と海と人をつなぐ」 第９回淀川河口域を考える会 ＪＦ大阪市漁協が開催 ＪＦ大阪市漁協（北村英一郎組合長）は去る１１月２６日、大阪市内で「第９回淀川河口域を考える会」を開催した。将来に向けた大阪湾・淀川河口域の生物、環境、文化、観光、食について、漁業者をはじめ、研究者…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121600301_01&feature_id=494",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "870bbbdc467c",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月16日 05:00 投稿 2026年12月16日 05:00 投稿 ＜海と紡ぐ 持続可能な国アイルランド＞１２ 自国養殖カキの先駆ＩＰＯ社 ピート香る逸品、世界で支持",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121600601_01&serialization_id=545",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "de3a10785148",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "讓學校午餐成為永續的日常—大享食育協會學校午餐政策倡議",
+   "url": "https://www.foodiedu.org/news/3155",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "f04653285dc3",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "臺灣學校供餐法制化",
+   "url": "https://www.foodiedu.org/tags/781",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "7ab70afc4387",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【EP04】蛤？有人研究學校午餐的歷史 / 王婉育",
+   "url": "https://www.foodiedu.org/news/3258",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "2f3941e78e37",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【EP03】走進日本學校午餐現場：食育、防災、設備與人力的觀察 / 楊宜靜",
+   "url": "https://www.foodiedu.org/news/3257",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "b56b39ab0e54",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "把原生植物帶回家：「永續森命力」在台灣米倉田中馬拉松",
+   "url": "https://www.foodiedu.org/news/3256",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "530508d34565",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【廣播】2027大享新食代",
+   "url": "https://www.foodiedu.org/project/3260",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "9721f01f21e9",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "永續森命力｜台灣原生植物與國產材推廣計劃",
+   "url": "https://www.foodiedu.org/project/3241",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "04561535a0b0",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【交流】亞洲多元文化食育教室",
+   "url": "https://www.foodiedu.org/project/3228",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "ca0e3c65f116",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【紀錄】2026秋季實習生週記",
+   "url": "https://www.foodiedu.org/project/3215",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "545e01299073",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【交流】學校營養午餐與食育（2026韓國光州廣域市與全北特別自治道篇）",
+   "url": "https://www.foodiedu.org/project/3193",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "5c3026dc8746",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "請升級或更換其他瀏覽器",
+   "url": "https://www.microsoft.com/zh-tw/download/internet-explorer.aspx",
+   "date": "2026-12-16T07:17:57+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "263233887df7",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan’s fresh flying squid landings hit 6-year high as Pacific stock outlook improves",
+   "url": "https://www.undercurrentnews.com/2026/12/15/japans-fresh-flying-squid-landings-hit-6-year-high-as-pacific-stock-outlook-improves/",
+   "date": "2026-12-16T05:45:01+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "bd983ddf5071",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Taiwanese, South Korean squid fleets face higher Falklands fees under new licensing regime",
+   "url": "https://www.undercurrentnews.com/2026/12/15/taiwanese-south-korean-squid-fleets-face-higher-falklands-fees-under-new-licensing-regime/",
+   "date": "2026-12-16T05:44:44+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "7d4534c1dd18",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan’s oyster supply crisis fuels surge in South Korean exports",
+   "url": "https://www.undercurrentnews.com/2026/12/15/japans-oyster-supply-crisis-fuels-surge-in-south-korean-exports/",
+   "date": "2026-12-16T05:43:54+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "e75c13461b11",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Canada’s Whitecap expands sourcing operations with launch of Latin American division",
+   "url": "https://www.undercurrentnews.com/2026/12/15/canadas-whitecap-expands-sourcing-operations-with-launch-of-latin-american-division/",
+   "date": "2026-12-16T02:52:42+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "42d754a88d68",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Tonnino owner commits to $60m investment, further M&A after landmark Chilean acquisition",
+   "url": "https://www.undercurrentnews.com/2026/12/15/tonnino-owner-commits-to-60m-investment-further-ma-after-landmark-chilean-acquisition/",
+   "date": "2026-12-16T02:38:46+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "f05d04591bf8",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Vinh Hoan to take full ownership of US business, install group CEO at helm",
+   "url": "https://www.undercurrentnews.com/2026/12/15/vinh-hoan-to-take-full-ownership-of-us-business-install-group-ceo-at-helm/",
+   "date": "2026-12-16T02:36:25+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "177504f1b978",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Is your salmon view missing coho, trout? Get the whole picture",
+   "url": "https://www.undercurrentnews.com/2026/12/15/is-your-salmon-view-missing-coho-trout-get-the-whole-picture/",
+   "date": "2026-12-16T02:33:26+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "4cf1e2ea89a2",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US regional council takes slow path to possible opening of lucrative scallop ground",
+   "url": "https://www.undercurrentnews.com/2026/12/15/us-regional-council-takes-slow-path-to-possible-opening-of-lucrative-scallop-ground/",
+   "date": "2026-12-16T02:29:40+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "8eb962d60483",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Ode owners move to take control of Icelandic salmon farmer Kaldvik in $113m refinancing deal",
+   "url": "https://www.undercurrentnews.com/2026/12/15/ode-owners-move-to-take-control-of-icelandic-salmon-farmer-kaldvik-in-113m-refinancing-deal/",
+   "date": "2026-12-16T02:04:05+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "ffd9b0d3c52b",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Captain Fresh opens Argentina office to source red shrimp",
+   "url": "https://www.undercurrentnews.com/2026/12/15/captain-fresh-opens-argentina-office-to-source-red-shrimp/",
+   "date": "2026-12-16T02:03:49+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
    "id": "fe6d2189794d",
    "source_id": "umios",
    "source": "Umios 海望達",
@@ -7675,6 +8182,54 @@
    ]
   },
   {
+   "id": "d81507de1336",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "紐西蘭320座農場面臨生存危機！「無皂苷藜麥」如何靠低栽培成本與產季差創造外銷商機？",
+   "url": "https://www.foodnext.net/column/columnist/paper/6591218478",
+   "date": "2026-12-15T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "4ae2c5039a74",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "總部營收成長就代表加盟主賺錢？從霸王茶姬、築間看連鎖餐飲的規模迷思",
+   "url": "https://www.foodnext.net/column/columnist/paper/6351218492",
+   "date": "2026-12-15T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "dfcd4d82776d",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "紫蘇施肥愈多產量反而愈低！苗栗農改場揭適量氮肥如何兼顧產量與機能性成分",
+   "url": "https://www.foodnext.net/science/technology/paper/6971218535",
+   "date": "2026-12-15T08:00:00+08:00",
+   "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "04564c1ed6fe",
    "source_id": "jfa",
    "source": "日本水産庁",
@@ -7966,88 +8521,88 @@
  ],
  "status": {
   "fa": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "tfrin": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:16:26+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 11,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 6,
    "error": null,
-   "at": "2026-12-15T20:16:26+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -8061,84 +8616,84 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 11,
+   "count": 18,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "agriharvest": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "HTTP Error 429: Too Many Requests",
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "foodiedu": {
    "ok": true,
-   "how": "rss",
-   "count": 8,
+   "how": "html",
+   "count": 11,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "fae": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "tfda": {
    "ok": false,
@@ -8159,28 +8714,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   },
   "tfif": {
    "ok": false,
@@ -8194,8 +8749,8 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-15T20:15:51+08:00"
+   "at": "2026-12-16T07:17:57+08:00"
   }
  },
- "updated": "2026-12-15T20:16:26+08:00"
+ "updated": "2026-12-16T07:17:57+08:00"
 }
