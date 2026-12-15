@@ -55,6 +55,18 @@ button{padding:7px 14px;border:0;border-radius:8px;background:var(--pri);color:#
   <div class="chips" id="chips"></div>
   <div id="list"></div>
 </div>
+<div id="price" hidden>
+  <div class="panel">
+    <b>💰 台灣漁產品批發行情</b> <small id="pinfo"></small>
+    <div class="bar" style="margin-top:8px">
+      <input type="search" id="pq" placeholder="搜尋魚種，如 虱目魚、白蝦、鰻…">
+      <select id="psort"><option value="vol">依成交量</option><option value="price">依均價</option><option value="d1">依日漲跌</option><option value="d7">依7日漲跌</option></select>
+      <label><input type="checkbox" id="pkey" checked> 只看重點魚種</label>
+    </div>
+    <div id="ptable"></div>
+    <small>資料來源：農業部農業資料開放平臺「漁產品批發市場交易行情」，各市場以交易量加權平均，單價為元／公斤、交易量為公斤（依官方資料）。點魚種可看各市場價格與長期走勢。走勢是從本站開始累積，日期越久越完整。當日資料可能尚未收完。</small>
+  </div>
+</div>
 <div id="manage" hidden>
   <div class="panel">
     <b>➕ 新增來源（優先收集）</b>
@@ -72,7 +84,7 @@ button{padding:7px 14px;border:0;border-radius:8px;background:var(--pri);color:#
 </main>
 <script>
 const D = /*__DATA__*/null;
-const TOPICS = {all:"全部", production:"🎣 生產端", processing:"🏭 加工端", sales:"🛒 銷售端", edu:"📚 食育培訓", manage:"⚙ 來源管理"};
+const TOPICS = {all:"全部", production:"🎣 生產端", processing:"🏭 加工端", sales:"🛒 銷售端", edu:"📚 食育培訓", price:"💰 原料行情", manage:"⚙ 來源管理"};
 const TOPICNAME = {production:"生產端",processing:"加工端",sales:"銷售端",edu:"食育培訓"};
 let topic = "all", tags = new Set();
 let favs; try{favs=new Set(JSON.parse(localStorage.getItem("favs")||"[]"))}catch(e){favs=new Set()}
@@ -83,7 +95,7 @@ if (D.digest){ $("digest").hidden=false; $("digest").innerHTML="<b>📌 今日�
 
 function renderTabs(){
   $("tabs").innerHTML = Object.entries(TOPICS).map(([k,v])=>{
-    const n = k==="all"?D.items.length:(k==="manage"?"":D.items.filter(i=>i.topic===k).length);
+    const n = k==="all"?D.items.length:((k==="manage"||k==="price")?"":D.items.filter(i=>i.topic===k).length);
     return `<div class="tab ${k===topic?"on":""}" onclick="topic='${k}';render()">${v}${n!==""?" ("+n+")":""}</div>`;}).join("");
 }
 function allTags(){ const c={}; D.items.forEach(i=>i.tags.forEach(t=>c[t]=(c[t]||0)+1));
@@ -136,9 +148,34 @@ function genCmd(){
   c+="\npython fetch.py";
   $("cmd").hidden=false; $("cmd").textContent=c;
 }
+
+const KEYFISH=["虱目魚","吳郭","白蝦","草蝦","鰻","鱸","石斑","鮭","鮪","魷","烏魚","鯛","鯖","秋刀","蚵","文蛤","午仔","赤宗","旗魚","鯧","小卷","花枝","鯽","鱈","鰹"];
+function spark(a,w=110,h=26){ if(a.length<2) return ""; const v=a.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),r=(mx-mn)||1;
+  const pts=v.map((y,i)=>`${(i/(v.length-1)*w).toFixed(1)},${(h-2-(y-mn)/r*(h-4)).toFixed(1)}`).join(" ");
+  const up=v[v.length-1]>=v[0]; return `<svg width="${w}" height="${h}"><polyline fill="none" stroke="${up?"#d9480f":"#2b8a3e"}" stroke-width="1.6" points="${pts}"/></svg>`; }
+const pct=(a,b)=>b?((a-b)/b*100):null;
+const fmtp=x=>x==null?"–":`<span style="color:${x>0?"#d9480f":x<0?"#2b8a3e":"inherit"}">${x>0?"▲":x<0?"▼":""}${Math.abs(x).toFixed(1)}%</span>`;
+let popen=null;
+function rowsPrice(){
+  const P=D.prices; if(!P) return [];
+  return Object.entries(P.series).map(([f,s])=>{ const l=s[s.length-1],p=s[s.length-2],w=s[Math.max(0,s.length-8)];
+    return {f,s,price:l[1],vol:l[2],date:l[0],d1:p?pct(l[1],p[1]):null,d7:s.length>2?pct(l[1],w[1]):null}; });
+}
+function renderPrice(){
+  const P=D.prices; if(!P){$("ptable").innerHTML='<div class="empty">尚無行情資料，請先執行 python fetch.py</div>';return;}
+  $("pinfo").textContent="最新交易日 "+P.latest;
+  const q=$("pq").value.trim(), key=$("pkey").checked, so=$("psort").value;
+  let R=rowsPrice().filter(r=>r.date>=P.latest.slice(0,8)+"00"||true).filter(r=>(!q||r.f.includes(q))&&(!key||q||KEYFISH.some(k=>r.f.includes(k))));
+  R.sort((a,b)=>so==="price"?b.price-a.price:so==="d1"?(b.d1??-999)-(a.d1??-999):so==="d7"?(b.d7??-999)-(a.d7??-999):b.vol-a.vol);
+  $("ptable").innerHTML=`<table><tr><th>魚種</th><th>均價 元/公斤</th><th>日漲跌</th><th>7日漲跌</th><th>走勢</th><th>交易量 公斤</th><th>資料日</th></tr>`+
+   R.slice(0,150).map(r=>`<tr style="cursor:pointer" onclick="popen=popen==='${r.f}'?null:'${r.f}';renderPrice()"><td><b>${esc(r.f)}</b></td><td>${r.price.toFixed(1)}</td><td>${fmtp(r.d1)}</td><td>${fmtp(r.d7)}</td><td>${spark(r.s.slice(-30))}</td><td>${Math.round(r.vol).toLocaleString()}</td><td>${r.date.slice(5)}</td></tr>`+
+   (popen===r.f?`<tr><td colspan="7" style="background:#f8fafc">${spark(r.s,420,60)}<br><small>${r.s.length} 天資料；各市場最新價：</small> `+((P.markets[r.f]||[]).map(m=>`<span class="tag">${esc(m[0])} ${m[1].toFixed(1)}（${Math.round(m[2])}）</span>`).join(" ")||"無")+`</td></tr>`:"")).join("")+"</table>"+(R.length?"":'<div class="empty">沒有符合的魚種</div>');
+}
+["pq","psort","pkey"].forEach(id=>$(id).addEventListener("input",renderPrice));
 function render(){
   renderTabs();
-  const m=topic==="manage"; $("feed").hidden=m; $("manage").hidden=!m;
+  const m=topic==="manage",pr=topic==="price"; $("feed").hidden=m||pr; $("manage").hidden=!m; $("price").hidden=!pr;
+  if(pr){renderPrice();return;}
   if(m){renderManage();return;}
   renderChips(); renderList();
 }

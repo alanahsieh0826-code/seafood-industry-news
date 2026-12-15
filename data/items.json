@@ -146,6 +146,22 @@
    ]
   },
   {
+   "id": "ef2ca589c7fa",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "公告「地方主管機關訂定牡蠣養殖漁業管理規範原則」 115-09-15",
+   "url": "https://www.fa.gov.tw/view.php?theme=Announcement_Info&subtheme=&id=607",
+   "date": "2026-12-16T07:51:56+08:00",
+   "first_seen": "2026-12-16T07:51:56+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
    "id": "4388e32ebb21",
    "source_id": "suikei",
    "source": "日刊水產",
@@ -8521,11 +8537,11 @@
  ],
  "status": {
   "fa": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-16T07:17:57+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-16T07:51:56+08:00"
   },
   "tfrin": {
    "ok": false,
@@ -8752,5 +8768,5 @@
    "at": "2026-12-16T07:17:57+08:00"
   }
  },
- "updated": "2026-12-16T07:17:57+08:00"
+ "updated": "2026-12-16T07:51:56+08:00"
 }

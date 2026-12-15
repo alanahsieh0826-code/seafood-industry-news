@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC_FILE = os.path.join(ROOT, "sources.json")
 TAG_FILE = os.path.join(ROOT, "tags.json")
 ITEMS_FILE = os.path.join(ROOT, "data", "items.json")
+PRICE_FILE = os.path.join(ROOT, "data", "prices.json")
 OUT_FILE = os.path.join(ROOT, "docs", "index.html")
 TPL_FILE = os.path.join(ROOT, "template.html")
 KEEP_DAYS = 90
@@ -197,10 +198,64 @@ def ai_enrich(new_items):
         return {}, ""
 
 
+# ---------- 原料行情：農業部開放資料(漁產品批發市場交易行情) ----------
+PRICE_API = "https://data.moa.gov.tw/Service/OpenData/FromM/AquaticTransData.aspx"
+PRICE_KEEP_DAYS = 365
+
+
+def roc_to_iso(d):
+    d = str(d)
+    return f"{int(d[:-4]) + 1911}-{d[-4:-2]}-{d[-2:]}"
+
+
+def update_prices():
+    """每天抓最新行情，依魚種彙整成日序列(各市場以交易量加權平均)，累積存檔。"""
+    db = json.load(open(PRICE_FILE, encoding="utf-8")) if os.path.exists(PRICE_FILE) else {"series": {}, "markets": {}}
+    raw = json.loads(http_get(PRICE_API, 60)[0])
+    agg = {}
+    for r in raw:
+        try:
+            fish, date = r["魚貨名稱"].strip(), roc_to_iso(r["交易日期"])
+            price, vol = float(r["平均價"] or 0), float(r["交易量"] or 0)
+        except Exception:
+            continue
+        if price <= 0:
+            continue
+        a = agg.setdefault((fish, date), [0.0, 0.0, 0.0, 0])
+        a[0] += price * vol; a[1] += vol; a[2] += price; a[3] += 1
+    latest = max((d for _, d in agg), default=None)
+    for (fish, date), a in agg.items():
+        price = a[0] / a[1] if a[1] else a[2] / a[3]
+        db["series"].setdefault(fish, {})[date] = [round(price, 1), round(a[1], 1)]
+    mk = {}
+    for r in raw:
+        try:
+            if roc_to_iso(r["交易日期"]) == latest and float(r["平均價"] or 0) > 0:
+                mk.setdefault(r["魚貨名稱"].strip(), []).append([r["市場名稱"], float(r["平均價"]), float(r["交易量"] or 0)])
+        except Exception:
+            pass
+    db["markets"] = {k: sorted(v, key=lambda x: -x[2])[:8] for k, v in mk.items()}
+    db["latest"] = latest
+    cutoff = (now() - timedelta(days=PRICE_KEEP_DAYS)).strftime("%Y-%m-%d")
+    for fish in list(db["series"]):
+        db["series"][fish] = {d: v for d, v in db["series"][fish].items() if d >= cutoff}
+    json.dump(db, open(PRICE_FILE, "w", encoding="utf-8"), ensure_ascii=False)
+    print(f"行情：{len(db['series'])} 種魚，最新交易日 {latest}")
+    return db
+
+
+def load_prices():
+    if not os.path.exists(PRICE_FILE):
+        return None
+    db = json.load(open(PRICE_FILE, encoding="utf-8"))
+    return {"latest": db.get("latest"), "markets": db.get("markets", {}),
+            "series": {f: sorted([d, v[0], v[1]] for d, v in ser.items()) for f, ser in db["series"].items()}}
+
+
 def build_html(db, cfg):
     tpl = open(TPL_FILE, encoding="utf-8").read()
     payload = {"updated": db["updated"], "digest": db.get("digest", ""), "items": db["items"],
-               "sources": cfg["sources"], "status": db.get("status", {})}
+               "sources": cfg["sources"], "status": db.get("status", {}), "prices": load_prices()}
     data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
     open(OUT_FILE, "w", encoding="utf-8").write(tpl.replace("/*__DATA__*/null", data))
@@ -258,6 +313,11 @@ def main():
             db["digest"] = digest
         json.dump(db, open(ITEMS_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"新增 {len(new_items)} 則")
+    if not a.build:
+        try:
+            update_prices()
+        except Exception as e:
+            print("行情更新失敗：", e)
     db.setdefault("updated", now().isoformat(timespec="seconds"))
     build_html(db, cfg)
 
