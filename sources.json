@@ -1,0 +1,603 @@
+{
+  "_說明": "topic: production生產端 / processing加工端 / sales銷售端 / edu食育食安培訓 ; priority:true 會置頂優先顯示; enabled:false 暫停; type: auto(自動找RSS，找不到就抓網頁連結) / rss / html / link(只放捷徑不抓取，如FB/X)",
+  "sources": [
+    {
+      "id": "fa",
+      "name": "漁業署",
+      "url": "https://www.fa.gov.tw/index.php",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "法規"
+      ],
+      "lang": "zh",
+      "priority": true
+    },
+    {
+      "id": "tfrin",
+      "name": "水試所",
+      "url": "https://www.tfrin.gov.tw/index.php",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "養殖"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "jfa",
+      "name": "日本水産庁",
+      "url": "https://www.jfa.maff.go.jp/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "法規",
+        "日本趨勢"
+      ],
+      "lang": "ja",
+      "priority": true
+    },
+    {
+      "id": "jfa-fb",
+      "name": "水産庁 Facebook",
+      "url": "https://www.facebook.com/suisanjapan.jfa/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "日本趨勢"
+      ],
+      "lang": "ja",
+      "type": "link"
+    },
+    {
+      "id": "norway",
+      "name": "Seafood from Norway",
+      "url": "https://seafoodfromnorway.com/",
+      "topic": "sales",
+      "tags": [
+        "水產",
+        "通路趨勢"
+      ],
+      "lang": "en"
+    },
+    {
+      "id": "umios",
+      "name": "Umios 海望達",
+      "url": "https://www.umios.com/",
+      "topic": "processing",
+      "tags": [
+        "水產",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "nissui",
+      "name": "日水 Nissui",
+      "url": "https://www.nissui.co.jp/",
+      "topic": "processing",
+      "tags": [
+        "水產",
+        "冷凍食品",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "nichirei",
+      "name": "日冷 Nichirei",
+      "url": "https://www.nichirei.co.jp/",
+      "topic": "processing",
+      "tags": [
+        "冷鏈",
+        "冷凍食品",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "marubeni",
+      "name": "丸紅 Marubeni",
+      "url": "https://www.marubeni.com/jp/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "原料行情",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "toyosuisan",
+      "name": "東洋水產 Maruchan",
+      "url": "https://www.maruchan.co.jp/",
+      "topic": "processing",
+      "tags": [
+        "水產",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "kyokuyo",
+      "name": "極洋 Kyokuyo",
+      "url": "https://www.kyokuyo.co.jp/",
+      "topic": "processing",
+      "tags": [
+        "水產",
+        "原料行情",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "aeon",
+      "name": "永旺 AEON",
+      "url": "https://www.aeon.info/",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "lopia",
+      "name": "LOPIA",
+      "url": "https://www.lopia.jp/",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "pxmart",
+      "name": "全聯",
+      "url": "https://www.pxmart.com.tw/",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢"
+      ],
+      "lang": "zh",
+      "note": "網站為動態載入，抓不到列表；目前僅保留捷徑，建議手動瀏覽",
+      "type": "link"
+    },
+    {
+      "id": "uni",
+      "name": "統一企業",
+      "url": "https://www.uni-president.com.tw/",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "yuanjia",
+      "name": "元家",
+      "url": "",
+      "topic": "processing",
+      "tags": [
+        "水產"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "dachan",
+      "name": "大成",
+      "url": "",
+      "topic": "processing",
+      "tags": [
+        "食安"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "shunyi",
+      "name": "順億",
+      "url": "",
+      "topic": "processing",
+      "tags": [
+        "水產"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "xinhefa",
+      "name": "新合發",
+      "url": "",
+      "topic": "processing",
+      "tags": [
+        "水產"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "yuren",
+      "name": "漁仁",
+      "url": "",
+      "topic": "processing",
+      "tags": [
+        "水產"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "jiuhao",
+      "name": "究好豬",
+      "url": "",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "greensafe",
+      "name": "GREEN & SAFE 永豐餘生技",
+      "url": "",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢",
+        "食安"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "待補官網網址"
+    },
+    {
+      "id": "undercurrent",
+      "name": "Undercurrent News",
+      "url": "https://www.undercurrentnews.com/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "原料行情"
+      ],
+      "lang": "en",
+      "priority": true
+    },
+    {
+      "id": "nikkan-x",
+      "name": "日刊漁協ニュース (X)",
+      "url": "https://x.com/ook3",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "日本趨勢"
+      ],
+      "lang": "ja",
+      "type": "link"
+    },
+    {
+      "id": "zengyoren",
+      "name": "JF全漁連",
+      "url": "https://www.zengyoren.or.jp/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "suikei",
+      "name": "日刊水產",
+      "url": "https://www.suikei.co.jp/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "原料行情",
+        "日本趨勢"
+      ],
+      "lang": "ja",
+      "priority": true
+    },
+    {
+      "id": "suisankai",
+      "name": "大日本水産会",
+      "url": "https://suisankai.or.jp/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "fish1996",
+      "name": "養殖漁業發展協會-市場展望",
+      "url": "https://www.fish1996.com.tw/founding.html",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "養殖",
+        "原料行情"
+      ],
+      "lang": "zh",
+      "priority": true
+    },
+    {
+      "id": "foodnext",
+      "name": "食力",
+      "url": "https://www.foodnext.net/",
+      "topic": "sales",
+      "tags": [
+        "食安",
+        "通路趨勢"
+      ],
+      "lang": "zh",
+      "priority": true
+    },
+    {
+      "id": "agriharvest",
+      "name": "農傳媒",
+      "url": "https://www.agriharvest.tw/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "原料行情"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "foodiedu",
+      "name": "大享食育",
+      "url": "https://www.foodiedu.org/",
+      "topic": "edu",
+      "tags": [
+        "食育"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "fae",
+      "name": "食農教育 (農業部)",
+      "url": "https://fae.moa.gov.tw/",
+      "topic": "edu",
+      "tags": [
+        "食育"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "aquadf",
+      "name": "台灣養殖漁業發展基金會",
+      "url": "https://sites.google.com/aquadf.org.tw/fishknowledge/",
+      "topic": "edu",
+      "tags": [
+        "水產",
+        "食育"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "osakana",
+      "name": "魚食普及推進センター",
+      "url": "https://osakana.suisankai.or.jp/",
+      "topic": "edu",
+      "tags": [
+        "水產",
+        "食育",
+        "日本趨勢"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "tfda",
+      "name": "衛福部食藥署",
+      "url": "https://www.fda.gov.tw/TC/index.aspx",
+      "topic": "processing",
+      "tags": [
+        "食安",
+        "法規"
+      ],
+      "lang": "zh",
+      "priority": true,
+      "note": "網站為動態載入，抓不到列表；目前僅保留捷徑，建議手動瀏覽",
+      "type": "link"
+    },
+    {
+      "id": "ehedg",
+      "name": "EHEDG 歐洲衛生工程與設計組織",
+      "url": "https://www.ehedg.org/",
+      "topic": "processing",
+      "tags": [
+        "食安",
+        "衛生設計"
+      ],
+      "lang": "en",
+      "note": "網站為動態載入，抓不到列表；目前僅保留捷徑，建議手動瀏覽",
+      "type": "link"
+    },
+    {
+      "id": "mirai",
+      "name": "未來流通研究所",
+      "url": "https://mirai.com.tw/",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢",
+        "日本趨勢"
+      ],
+      "lang": "zh",
+      "priority": true
+    },
+    {
+      "id": "japannewsbreak",
+      "name": "日本即時快訊",
+      "url": "https://japannewsbreak.com.tw/",
+      "topic": "sales",
+      "tags": [
+        "日本趨勢",
+        "通路趨勢"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "welabar",
+      "name": "未來超商 weLABar",
+      "url": "https://welabar01.blogspot.com/",
+      "topic": "sales",
+      "tags": [
+        "通路趨勢",
+        "日本趨勢"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "frozenfoodpress",
+      "name": "冷凍食品新聞 Frozen Food Press",
+      "url": "https://frozenfoodpress.com/",
+      "topic": "processing",
+      "tags": [
+        "冷凍食品",
+        "冷鏈"
+      ],
+      "lang": "ja"
+    },
+    {
+      "id": "tfif",
+      "name": "食品工業發展研究所 教育訓練",
+      "url": "https://training.tfif.org.tw/",
+      "topic": "edu",
+      "tags": [
+        "食安",
+        "教育訓練"
+      ],
+      "lang": "zh",
+      "note": "網站為動態載入，抓不到列表；目前僅保留捷徑，建議手動瀏覽",
+      "type": "link"
+    },
+    {
+      "id": "tycg-food",
+      "name": "桃園市食安 教育訓練",
+      "url": "https://food-safety.tycg.gov.tw/cp.aspx?n=1183",
+      "topic": "edu",
+      "tags": [
+        "食安",
+        "教育訓練"
+      ],
+      "lang": "zh"
+    },
+    {
+      "id": "s-thefishsite",
+      "name": "【建議】The Fish Site",
+      "url": "https://thefishsite.com/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "養殖"
+      ],
+      "lang": "en",
+      "enabled": false,
+      "note": "建議新增：全球養殖技術/疾病/飼料"
+    },
+    {
+      "id": "s-seafoodsource",
+      "name": "【建議】SeafoodSource",
+      "url": "https://www.seafoodsource.com/",
+      "topic": "sales",
+      "tags": [
+        "水產",
+        "通路趨勢",
+        "原料行情"
+      ],
+      "lang": "en",
+      "enabled": false,
+      "note": "建議新增：全球海鮮商業新聞"
+    },
+    {
+      "id": "s-globefish",
+      "name": "【建議】FAO GLOBEFISH",
+      "url": "https://www.fao.org/in-action/globefish/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "原料行情"
+      ],
+      "lang": "en",
+      "enabled": false,
+      "note": "建議新增：FAO 水產品價格與市場報告"
+    },
+    {
+      "id": "s-gaa",
+      "name": "【建議】Global Seafood Alliance (BAP)",
+      "url": "https://www.globalseafood.org/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "食安",
+        "認證"
+      ],
+      "lang": "en",
+      "enabled": false,
+      "note": "建議新增：BAP 認證與養殖專欄"
+    },
+    {
+      "id": "s-foodsafetynews",
+      "name": "【建議】Food Safety News",
+      "url": "https://www.foodsafetynews.com/",
+      "topic": "processing",
+      "tags": [
+        "食安"
+      ],
+      "lang": "en",
+      "enabled": false,
+      "note": "建議新增：全球食安事件/召回"
+    },
+    {
+      "id": "s-mhlw",
+      "name": "【建議】厚生労働省 食品",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/index.html",
+      "topic": "processing",
+      "tags": [
+        "食安",
+        "法規",
+        "日本趨勢"
+      ],
+      "lang": "ja",
+      "enabled": false,
+      "note": "建議新增：日本食品衛生法規/HACCP"
+    },
+    {
+      "id": "s-amis",
+      "name": "【建議】農產品批發市場交易行情站(漁產)",
+      "url": "https://amis.afa.gov.tw/",
+      "topic": "production",
+      "tags": [
+        "原料行情",
+        "水產"
+      ],
+      "lang": "zh",
+      "enabled": false,
+      "note": "建議新增：台灣每日漁產批發行情"
+    },
+    {
+      "id": "s-fishfarmingexpert",
+      "name": "【建議】Fish Farming Expert",
+      "url": "https://www.fishfarmingexpert.com/",
+      "topic": "production",
+      "tags": [
+        "水產",
+        "養殖"
+      ],
+      "lang": "en",
+      "enabled": false,
+      "note": "建議新增：鮭鱒養殖產業動態"
+    }
+  ]
+}

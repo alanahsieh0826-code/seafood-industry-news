@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>水產・食品產業情報</title>
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--ink:#1d2733;--mute:#6b7785;--line:#e2e7ee;--pri:#0b6e99;--pri-bg:#e3f2f9;--hot:#d9480f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:linear-gradient(135deg,#0b4f6c,#0b6e99);color:#fff;padding:18px 20px}
+header h1{margin:0;font-size:20px}header small{opacity:.8}
+main{max-width:1100px;margin:0 auto;padding:14px}
+.digest{background:#fff8e6;border:1px solid #f1d98a;border-radius:10px;padding:10px 14px;margin-bottom:12px;white-space:pre-line}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tab{border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:20px;cursor:pointer;font-size:14px}
+.tab.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+input[type=search],select,input[type=text],textarea{padding:7px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+input[type=search]{flex:1;min-width:180px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font-size:12.5px;padding:3px 10px;border-radius:14px;background:#eaeef3;cursor:pointer;border:1px solid transparent;user-select:none}
+.chip.on{background:var(--pri-bg);border-color:var(--pri);color:var(--pri);font-weight:600}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+.item.pri{border-left:4px solid var(--hot)}
+.item a{color:var(--ink);text-decoration:none;font-weight:600}.item a:hover{color:var(--pri);text-decoration:underline}
+.item .zh{color:var(--pri);font-size:14px;margin-top:2px}
+.meta{font-size:12.5px;color:var(--mute);margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tag{background:#eef3f7;border-radius:10px;padding:1px 8px;font-size:12px}
+.star{cursor:pointer;color:#bbb;font-size:17px;margin-left:auto}.star.on{color:#f5a623}
+.tp{font-size:11.5px;padding:1px 7px;border-radius:4px;background:var(--pri);color:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:13.5px;vertical-align:top}
+th{background:#eef3f7}.bad{color:#c92a2a}.good{color:#2b8a3e}.dim{opacity:.55}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+.panel label{display:block;margin:6px 0 2px;font-size:13px;color:var(--mute)}
+.panel input[type=text],.panel select{width:100%}
+pre{background:#10202c;color:#d7f0ff;padding:10px;border-radius:8px;overflow:auto;font-size:13px;white-space:pre-wrap;word-break:break-all}
+button{padding:7px 14px;border:0;border-radius:8px;background:var(--pri);color:#fff;cursor:pointer;font:inherit}
+.empty{text-align:center;color:var(--mute);padding:40px}
+</style>
+</head>
+<body>
+<header><h1>🐟 水產・食品產業情報</h1><small id="upd"></small></header>
+<main>
+<div id="digest" class="digest" hidden></div>
+<div class="tabs" id="tabs"></div>
+<div id="feed">
+  <div class="bar">
+    <input type="search" id="q" placeholder="搜尋標題、來源、標籤…">
+    <select id="period"><option value="1">今天</option><option value="3">3 天內</option><option value="7" selected>7 天內</option><option value="30">30 天內</option><option value="9999">全部</option></select>
+    <select id="src"><option value="">所有來源</option></select>
+    <label><input type="checkbox" id="pri"> 只看優先來源</label>
+    <label><input type="checkbox" id="fav"> ⭐ 我的收藏</label>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="list"></div>
+</div>
+<div id="manage" hidden>
+  <div class="panel">
+    <b>➕ 新增來源（優先收集）</b>
+    <label>網址</label><input type="text" id="n_url" placeholder="https://...">
+    <label>名稱</label><input type="text" id="n_name">
+    <label>主題</label><select id="n_topic"><option value="production">生產端</option><option value="processing">加工端</option><option value="sales">銷售端</option><option value="edu">食育培訓</option></select>
+    <label>標籤（逗號分隔，如 水產,食安）</label><input type="text" id="n_tags">
+    <label><input type="checkbox" id="n_pri"> 設為優先來源（置頂標示）</label>
+    <p><button onclick="genCmd()">產生新增指令</button></p>
+    <pre id="cmd" hidden></pre>
+    <small>靜態網頁無法直接寫檔，複製指令到終端機執行後，下次更新就會納入；或直接編輯 <code>sources.json</code>。</small>
+  </div>
+  <div class="panel"><b>來源狀態</b><div id="srctable"></div></div>
+</div>
+</main>
+<script>
+const D = /*__DATA__*/null;
+const TOPICS = {all:"全部", production:"🎣 生產端", processing:"🏭 加工端", sales:"🛒 銷售端", edu:"📚 食育培訓", manage:"⚙ 來源管理"};
+const TOPICNAME = {production:"生產端",processing:"加工端",sales:"銷售端",edu:"食育培訓"};
+let topic = "all", tags = new Set();
+let favs; try{favs=new Set(JSON.parse(localStorage.getItem("favs")||"[]"))}catch(e){favs=new Set()}
+const $ = id => document.getElementById(id);
+const esc = s => (s||"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("upd").textContent = "最後更新：" + (D.updated||"").replace("T"," ").slice(0,16) + "　共 " + D.items.length + " 則";
+if (D.digest){ $("digest").hidden=false; $("digest").innerHTML="<b>📌 今日重點（AI 彙整）</b>\n"+esc(D.digest); }
+
+function renderTabs(){
+  $("tabs").innerHTML = Object.entries(TOPICS).map(([k,v])=>{
+    const n = k==="all"?D.items.length:(k==="manage"?"":D.items.filter(i=>i.topic===k).length);
+    return `<div class="tab ${k===topic?"on":""}" onclick="topic='${k}';render()">${v}${n!==""?" ("+n+")":""}</div>`;}).join("");
+}
+function allTags(){ const c={}; D.items.forEach(i=>i.tags.forEach(t=>c[t]=(c[t]||0)+1));
+  return Object.entries(c).sort((a,b)=>b[1]-a[1]); }
+function renderChips(){
+  $("chips").innerHTML = allTags().map(([t,n])=>`<span class="chip ${tags.has(t)?"on":""}" onclick="tags.has('${t}')?tags.delete('${t}'):tags.add('${t}');render()">#${t} ${n}</span>`).join("");
+}
+function fillSrc(){
+  const cur=$("src").value;
+  $("src").innerHTML='<option value="">所有來源</option>'+D.sources.filter(s=>s.type!=="link"&&s.url&&s.enabled!==false).map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join("");
+  $("src").value=cur;
+}
+function filtered(){
+  const q=$("q").value.trim().toLowerCase(), days=+$("period").value, now=Date.now();
+  return D.items.filter(i=>{
+    if(topic!=="all"&&i.topic!==topic) return false;
+    if($("src").value&&i.source_id!==$("src").value) return false;
+    if($("pri").checked&&!i.priority) return false;
+    if($("fav").checked&&!favs.has(i.id)) return false;
+    if(now-new Date(i.date).getTime()>days*864e5) return false;
+    for(const t of tags) if(!i.tags.includes(t)) return false;
+    if(q&&!(i.title+(i.title_zh||"")+i.source+i.tags.join(" ")).toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a,b)=>(b.priority-a.priority)||(b.date>a.date?1:-1));
+}
+function toggleFav(id){ favs.has(id)?favs.delete(id):favs.add(id); try{localStorage.setItem("favs",JSON.stringify([...favs]))}catch(e){} render(); }
+function renderList(){
+  const L=filtered();
+  $("list").innerHTML = L.length? L.slice(0,300).map(i=>`<div class="item ${i.priority?"pri":""}">
+    <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+    ${i.title_zh?`<div class="zh">${esc(i.title_zh)}</div>`:""}
+    <div class="meta"><span class="tp">${TOPICNAME[i.topic]||i.topic}</span><span>${esc(i.source)}</span><span>${i.date.slice(0,10)}</span>
+    ${i.tags.map(t=>`<span class="tag">#${esc(t)}</span>`).join("")}
+    <span class="star ${favs.has(i.id)?"on":""}" onclick="toggleFav('${i.id}')">★</span></div></div>`).join("")
+    : '<div class="empty">沒有符合條件的資料。可放寬時間範圍或清除標籤。</div>';
+}
+function renderManage(){
+  const rows=D.sources.map(s=>{
+    const st=D.status[s.id]; const off=s.enabled===false;
+    const stat = s.type==="link"?'<span>僅捷徑</span>': off?(s.note||"停用"): !st?"尚未抓取": st.ok?`<span class="good">✔ ${st.how} ${st.count} 則</span>`:`<span class="bad">✖ ${esc(st.error||"抓不到內容")}</span>`;
+    return `<tr class="${off?"dim":""}"><td>${s.priority?"⭐ ":""}${s.url?`<a href="${esc(s.url)}" target="_blank">${esc(s.name)}</a>`:esc(s.name)}</td><td>${TOPICNAME[s.topic]}</td><td>${(s.tags||[]).map(t=>"#"+t).join(" ")}</td><td>${stat}</td></tr>`;}).join("");
+  $("srctable").innerHTML=`<table><tr><th>來源</th><th>主題</th><th>標籤</th><th>狀態</th></tr>${rows}</table>`;
+}
+function genCmd(){
+  const u=$("n_url").value.trim(), n=$("n_name").value.trim()||u;
+  if(!u){alert("請輸入網址");return;}
+  let c=`python add_source.py "${u}" "${n}" ${$("n_topic").value}`;
+  if($("n_tags").value.trim()) c+=` --tags ${$("n_tags").value.trim().replace(/\s+/g,"")}`;
+  if($("n_pri").checked) c+=" --priority";
+  c+="\npython fetch.py";
+  $("cmd").hidden=false; $("cmd").textContent=c;
+}
+function render(){
+  renderTabs();
+  const m=topic==="manage"; $("feed").hidden=m; $("manage").hidden=!m;
+  if(m){renderManage();return;}
+  renderChips(); renderList();
+}
+["q","period","src","pri","fav"].forEach(id=>$(id).addEventListener("input",renderList));
+fillSrc(); render();
+</script>
+</body>
+</html>
