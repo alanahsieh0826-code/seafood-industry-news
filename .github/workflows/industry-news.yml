@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "30 22 * * *"   # 台灣時間每天 06:30
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/**"]   # 本機更新推上來後，只重新發布網頁，不重抓
 permissions:
   contents: write
   pages: write
@@ -17,7 +20,8 @@ jobs:
       - name: 抓取並產生網頁
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python fetch.py
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then python fetch.py --build; else python fetch.py; fi
       - name: 保存資料
         run: |
           git config user.name "news-bot"; git config user.email "bot@users.noreply.github.com"
