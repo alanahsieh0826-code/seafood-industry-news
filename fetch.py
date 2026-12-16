@@ -6,7 +6,7 @@
   python fetch.py --only undercurrent,fa   # 只抓指定來源 id
 設定 ANTHROPIC_API_KEY 環境變數時，會自動把日文/英文標題翻成繁中並產生每日重點。
 """
-import argparse, json, os, re, sys, urllib.request, urllib.parse, html, hashlib
+import argparse, json, os, re, sys, time, urllib.request, urllib.parse, html, hashlib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -33,7 +33,23 @@ def now():
     return datetime.now(TZ)
 
 
-def http_get(url, timeout=20):
+def http_get(url, timeout=20, retries=3):
+    """逾時或暫時性錯誤時重試(等待時間逐次加長：30s/45s/60s，間隔 3s/6s)"""
+    last = None
+    for n in range(retries):
+        try:
+            return _http_get(url, max(timeout, 30) + 15 * n if retries > 1 else timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504):
+                raise
+            last = e
+        except Exception as e:  # 逾時、連線重置、DNS 暫時失敗
+            last = e
+        time.sleep(3 * (n + 1))
+    raise last
+
+
+def _http_get(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-TW,ja,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         raw = r.read(3_000_000)
@@ -148,7 +164,7 @@ def fetch_source(s):
             candidates += [root + p for p in ("/feed", "/rss", "/rss.xml", "/feed/")]
         for c in candidates:
             try:
-                t, f = (text, final) if c == base else http_get(c, 12)
+                t, f = (text, final) if c == base else http_get(c, 12, 1)
                 if "<rss" in t[:3000] or "<feed" in t[:3000] or "<rdf" in t[:3000].lower():
                     items = parse_feed(t, f)
                     how = "rss"

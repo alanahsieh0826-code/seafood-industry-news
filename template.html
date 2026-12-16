@@ -135,7 +135,7 @@ function renderList(){
 function renderManage(){
   const rows=D.sources.map(s=>{
     const st=D.status[s.id]; const off=s.enabled===false;
-    const stat = s.type==="link"?'<span>僅捷徑</span>': off?(s.note||"停用"): !st?"尚未抓取": st.ok?`<span class="good">✔ ${st.how} ${st.count} 則</span>`:`<span class="bad">✖ ${esc(st.error||"抓不到內容")}</span>`;
+    const stat = s.type==="link"?'<span>擋自動抓取</span>': off?(s.note||"停用"): !st?"尚未抓取": st.ok?`<span class="good">✔ ${st.how} ${st.count} 則</span>`:`<span class="bad">✖ ${esc(st.error||"抓不到內容")}</span>`;
     return `<tr class="${off?"dim":""}"><td>${s.priority?"⭐ ":""}${s.url?`<a href="${esc(s.url)}" target="_blank">${esc(s.name)}</a>`:esc(s.name)}</td><td>${TOPICNAME[s.topic]}</td><td>${(s.tags||[]).map(t=>"#"+t).join(" ")}</td><td>${stat}</td></tr>`;}).join("");
   $("srctable").innerHTML=`<table><tr><th>來源</th><th>主題</th><th>標籤</th><th>狀態</th></tr>${rows}</table>`;
 }
