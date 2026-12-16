@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/**"]   # 本機更新推上來後，只重新發布網頁，不重抓
+    paths: ["data/**", "sources.json", "tags.json", "template.html", "fetch.py", ".github/workflows/industry-news.yml"]   # 本機更新推上來後，只重新發布網頁，不重抓
 permissions:
   contents: write
   pages: write
