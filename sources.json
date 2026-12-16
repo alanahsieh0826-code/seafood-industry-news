@@ -177,26 +177,26 @@
     {
       "id": "yuanjia",
       "name": "元家",
-      "url": "",
+      "url": "https://www.asf.com.tw/",
       "topic": "processing",
       "tags": [
         "水產"
       ],
       "lang": "zh",
-      "enabled": false,
-      "note": "待補官網網址"
+      "enabled": true,
+      "note": "元家宅鮮配官網，動態載入抓不到內容，僅捷徑",
+      "type": "link"
     },
     {
       "id": "dachan",
       "name": "大成",
-      "url": "",
+      "url": "https://www.dachan.com/",
       "topic": "processing",
       "tags": [
         "食安"
       ],
       "lang": "zh",
-      "enabled": false,
-      "note": "待補官網網址"
+      "enabled": true
     },
     {
       "id": "shunyi",
@@ -208,7 +208,7 @@
       ],
       "lang": "zh",
       "enabled": false,
-      "note": "待補官網網址"
+      "note": "查無官網(隸屬隆順漁業集團，主要是門市/社群)，有網址再補"
     },
     {
       "id": "xinhefa",
@@ -220,7 +220,7 @@
       ],
       "lang": "zh",
       "enabled": false,
-      "note": "待補官網網址"
+      "note": "查無官網，有網址再補"
     },
     {
       "id": "yuren",
@@ -232,7 +232,7 @@
       ],
       "lang": "zh",
       "enabled": false,
-      "note": "待補官網網址"
+      "note": "查無公開官網，請確認正確名稱/網址"
     },
     {
       "id": "jiuhao",
@@ -244,20 +244,19 @@
       ],
       "lang": "zh",
       "enabled": false,
-      "note": "待補官網網址"
+      "note": "品牌隸屬祥圃實業，查無官網，有網址再補"
     },
     {
       "id": "greensafe",
       "name": "GREEN & SAFE 永豐餘生技",
-      "url": "",
+      "url": "https://www.green-n-safe.com/",
       "topic": "sales",
       "tags": [
         "通路趨勢",
         "食安"
       ],
       "lang": "zh",
-      "enabled": false,
-      "note": "待補官網網址"
+      "enabled": true
     },
     {
       "id": "undercurrent",
