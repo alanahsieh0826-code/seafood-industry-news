@@ -29,6 +29,16 @@ NAV_WORDS = re.compile(r"^(home|top|menu|login|log in|sign in|contact|about|priv
                        r"首頁|關於我們|聯絡我們|網站導覽|隱私|登入|更多|會員|訂閱)", re.I)
 
 
+JUNK_TITLE = re.compile(r"升級或更換|更換.{0,4}瀏覽器|瀏覽器.{0,6}(版本|升級)|enable javascript|upgrade your browser|cookie (policy|settings)|隱私權政策|使用條款", re.I)
+# 站內導覽常見的社群/瀏覽器下載連結，不是文章
+JUNK_HOST = re.compile(r"^((www|l|m)\.)?(facebook|instagram|twitter|x|line|threads)\.(com|me)$|^(www\.)?(microsoft|mozilla|apple|adobe)\.com$", re.I)
+
+
+def is_junk(title, url):
+    host = urllib.parse.urlparse(url).netloc.lower()
+    return bool(JUNK_TITLE.search(title)) or bool(JUNK_HOST.search(host))
+
+
 def now():
     return datetime.now(TZ)
 
@@ -308,6 +318,8 @@ def main():
                                          "error": err, "at": today}
                 print(("OK  " if not err and items else "FAIL"), s["name"], how, len(items), err or "")
                 for it in items:
+                    if is_junk(it["title"], it["url"]):
+                        continue
                     iid = hashlib.md5(it["url"].encode()).hexdigest()[:12]
                     if iid in known:
                         continue
@@ -322,7 +334,7 @@ def main():
             if i["id"] in zh:
                 i["title_zh"] = zh[i["id"]]
         cutoff = (now() - timedelta(days=KEEP_DAYS)).isoformat()
-        db["items"] = sorted((i for i in known.values() if i["date"] >= cutoff),
+        db["items"] = sorted((i for i in known.values() if i["date"] >= cutoff and not is_junk(i["title"], i["url"])),
                              key=lambda x: x["date"], reverse=True)
         db["updated"] = today
         if digest:

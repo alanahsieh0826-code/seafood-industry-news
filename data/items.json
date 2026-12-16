@@ -1,6 +1,118 @@
 {
  "items": [
   {
+   "id": "4262c8d455b3",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "中文版-漁船幹部船員在港防颱準備應有知能",
+   "url": "https://www.youtube.com/embed/PVfsASkGwto",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
+   "id": "3feeb0b30e73",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "印尼文版-漁船幹部船員在港防颱準備應有知能",
+   "url": "https://www.youtube.com/embed/cQjWEe-a4N4",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
+   "id": "a2a5647b3668",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "英文版-漁船幹部船員在港防颱準備應有知能",
+   "url": "https://www.youtube.com/embed/vQY2FM_J9C0",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
+   "id": "1b17dfadd885",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "菲律賓文版-漁船幹部船員在港防颱準備應有知能",
+   "url": "https://www.youtube.com/embed/1uAyqS69FbY",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
+   "id": "a60b61351762",
+   "source_id": "aquadf",
+   "source": "台灣養殖漁業發展基金會",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "https://www.youtube.com/watch?v=JT6dkTk4HRU",
+   "url": "https://www.youtube.com/watch?v=JT6dkTk4HRU",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "水產",
+    "食育"
+   ]
+  },
+  {
+   "id": "7020a2a5677f",
+   "source_id": "aquadf",
+   "source": "台灣養殖漁業發展基金會",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "認識國產水產品及營養",
+   "url": "https://sites.google.com/aquadf.org.tw/fishknowledge/認識國產水產品及營養",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "水產",
+    "食育"
+   ]
+  },
+  {
+   "id": "1b7b1cf17b8a",
+   "source_id": "tycg-food",
+   "source": "桃園市食安 教育訓練",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "本市食享冰箱地圖",
+   "url": "https://www.google.com/maps/d/edit?mid=1Jh1gfvQwdEcj4fdWC3gkKuGQTmQk8M0&ll=25.052581875199934%2C121.21034579999997&z=11",
+   "date": "2026-12-16T09:00:38+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "食安",
+    "教育訓練"
+   ]
+  },
+  {
    "id": "88cb6017cacf",
    "source_id": "fae",
    "source": "食農教育 (農業部)",
@@ -372,21 +484,6 @@
    "priority": false,
    "title": "【交流】學校營養午餐與食育（2026韓國光州廣域市與全北特別自治道篇）",
    "url": "https://www.foodiedu.org/project/3193",
-   "date": "2026-12-16T07:17:57+08:00",
-   "first_seen": "2026-12-16T07:17:57+08:00",
-   "tags": [
-    "食育"
-   ]
-  },
-  {
-   "id": "5c3026dc8746",
-   "source_id": "foodiedu",
-   "source": "大享食育",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "請升級或更換其他瀏覽器",
-   "url": "https://www.microsoft.com/zh-tw/download/internet-explorer.aspx",
    "date": "2026-12-16T07:17:57+08:00",
    "first_seen": "2026-12-16T07:17:57+08:00",
    "tags": [
@@ -1041,22 +1138,6 @@
    ]
   },
   {
-   "id": "794188a56ed6",
-   "source_id": "lopia",
-   "source": "LOPIA",
-   "topic": "sales",
-   "lang": "ja",
-   "priority": false,
-   "title": "aioi_unibio_official",
-   "url": "https://www.instagram.com/aioi_unibio_official/",
-   "date": "2026-12-15T20:16:26+08:00",
-   "first_seen": "2026-12-15T20:16:26+08:00",
-   "tags": [
-    "通路趨勢",
-    "日本趨勢"
-   ]
-  },
-  {
    "id": "b62e9bbf5a88",
    "source_id": "fa",
    "source": "漁業署",
@@ -1392,70 +1473,6 @@
     "水產",
     "法規",
     "原料行情"
-   ]
-  },
-  {
-   "id": "4262c8d455b3",
-   "source_id": "fa",
-   "source": "漁業署",
-   "topic": "production",
-   "lang": "zh",
-   "priority": true,
-   "title": "中文版-漁船幹部船員在港防颱準備應有知能",
-   "url": "https://www.youtube.com/embed/PVfsASkGwto",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "法規"
-   ]
-  },
-  {
-   "id": "3feeb0b30e73",
-   "source_id": "fa",
-   "source": "漁業署",
-   "topic": "production",
-   "lang": "zh",
-   "priority": true,
-   "title": "印尼文版-漁船幹部船員在港防颱準備應有知能",
-   "url": "https://www.youtube.com/embed/cQjWEe-a4N4",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "法規"
-   ]
-  },
-  {
-   "id": "a2a5647b3668",
-   "source_id": "fa",
-   "source": "漁業署",
-   "topic": "production",
-   "lang": "zh",
-   "priority": true,
-   "title": "英文版-漁船幹部船員在港防颱準備應有知能",
-   "url": "https://www.youtube.com/embed/vQY2FM_J9C0",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "法規"
-   ]
-  },
-  {
-   "id": "1b17dfadd885",
-   "source_id": "fa",
-   "source": "漁業署",
-   "topic": "production",
-   "lang": "zh",
-   "priority": true,
-   "title": "菲律賓文版-漁船幹部船員在港防颱準備應有知能",
-   "url": "https://www.youtube.com/embed/1uAyqS69FbY",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "法規"
    ]
   },
   {
@@ -4562,22 +4579,6 @@
    ]
   },
   {
-   "id": "1baf5e7db0ea",
-   "source_id": "zengyoren",
-   "source": "JF全漁連",
-   "topic": "production",
-   "lang": "ja",
-   "priority": false,
-   "title": "公式Facebook",
-   "url": "https://www.facebook.com/JFsakanadia/",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "日本趨勢"
-   ]
-  },
-  {
    "id": "845a14c05c75",
    "source_id": "zengyoren",
    "source": "JF全漁連",
@@ -6273,22 +6274,6 @@
    ]
   },
   {
-   "id": "79083839f868",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "#食魚教育推廣計畫",
-   "url": "https://www.facebook.com/hashtag/%E9%A3%9F%E9%AD%9A%E6%95%99%E8%82%B2%E6%8E%A8%E5%BB%A3%E8%A8%88%E7%95%AB?__eep__=6&__cft__[0]=AZXzeyEnd0Z_c5tqNofTwnP_V6P5FRprnztFxC2vUaN1Q_mx9WBkWF1EOIU9HwxbvirwL75TRw7LBDpk8lMQo6Y3Sby_a-a7YtA12l6kzHA3yKBaZBRct1n7Q9dWi9fqaVing-Fpu9hrxgHf_33ydv-1idMFZEuX-Qml0cDnTUQwAgUGipgHo0UmISVlWDq9IpzEmjigZHmVVY7VIz4eSVNPgEJ_ZDun648XGKbNzk7s1A&__tn__=*NK-y-R",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
    "id": "f1fc1cda651e",
    "source_id": "aquadf",
    "source": "台灣養殖漁業發展基金會",
@@ -6329,22 +6314,6 @@
    "priority": false,
    "title": "https://forms.gle/cRTkKoiXMUSQ96Sx6",
    "url": "https://forms.gle/cRTkKoiXMUSQ96Sx6",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
-   "id": "a60b61351762",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "https://www.youtube.com/watch?v=JT6dkTk4HRU",
-   "url": "https://www.youtube.com/watch?v=JT6dkTk4HRU",
    "date": "2026-12-15T20:15:51+08:00",
    "first_seen": "2026-12-15T20:15:51+08:00",
    "tags": [
@@ -6433,86 +6402,6 @@
    ]
   },
   {
-   "id": "4bf560d75acb",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "#支持台灣國產水產",
-   "url": "https://www.facebook.com/TWAQgreat/",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
-   "id": "858fca6a58df",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "#吃魚從孩子做起",
-   "url": "https://www.facebook.com/hashtag/%E5%90%83%E9%AD%9A%E5%BE%9E%E5%AD%A9%E5%AD%90%E5%81%9A%E8%B5%B7?__eep__=6&__cft__[0]=AZV2L7kUQXg9jzkfMopKbghwjd2NZhyOQGt3hmMqsron6JDhx0wzr_PELb5E-8SAcWf58PbzNKBHmgRe-uKS36BrT8tTzYHFSgROBDnPM3OmsJpTnHt_oXaMa8TfbQjKSCSpQOcsVGJM5fuAALc1Zf2BM68ZOPkU03sUSVON_Ys5qA&__tn__=*NK-R",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
-   "id": "ad0623d83a1a",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "#食魚親子嘉年華",
-   "url": "https://www.facebook.com/hashtag/%E9%A3%9F%E9%AD%9A%E8%A6%AA%E5%AD%90%E5%98%89%E5%B9%B4%E8%8F%AF?__eep__=6&__cft__[0]=AZW3HMwMsLtNVJqz_94pyL813ETc5KdIS593DPbomMTr4qiugbcqXYl5UujqASKCkeKk8FGx1RqrbN56ITEfWrq6NYBvip4TreRf7QaZY3VDlujgUnegevW6hMNIhYF4pGJiFPFuJStqSVcvbq5kS0mxHqASjiGxzH7uTfcbOcqPZ4z81rPQsey2rYVcdmRWwLZ3OFed54C0cSADhnPIpgCs&__tn__=*NK-R",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
-   "id": "760c881b46db",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "https://reurl.cc/dnr5aV",
-   "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Freurl.cc%2Fdnr5aV%3Ffbclid%3DIwZXh0bgNhZW0CMTAAAR07zg-unMiLvL5IutFymJr586gRZr16NtHveBTooBGeTA2FqxANSvFjp5Q_aem_AQKfQAMpjaDlPcRU1TZdsm1TYGcdBGjQzghwK4TxMHnXrqAlPeJwuxozEdJ2hxfDcUbLak_agWFhH-yfrK1RuuE5&h=AT1Yr56qnBvVYXs3OqNnxJzsa-RDCF4pafsa76rPrTrihL9yvUAqbJNBlYkrSnYTWw_CQoqadQ3mUficzuEAznXYZUybldAEUzpzw0pp-pGRsZEhQEbzfi58fTyxJTfZkk1f&__tn__=-UK*F&c[0]=AT3uQIQHp-4ffk4VnAANLw4M3tt9D4FE5wnO1FUJK3Z3-OUq6ZK4S43ppijqF7uSAVOaJPloA9v-HEqKltLZdCcWOM9gGfm35hBFtS5WagcIaUhqk39X1R1lTHWW1PssHCrnUqEuH92oSYxDxABV8BkV6G3jU_taxsIredV9mnJJxM4DQS6XbgtTZvtOWcFt2ZMc5YlKfHm8T6XuR5oT87qKtohMjOcD5MCu",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
-   "id": "52376a9c8189",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "https://reurl.cc/Rqd18r",
-   "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Freurl.cc%2FRqd18r%3Ffbclid%3DIwZXh0bgNhZW0CMTAAAR1ovPGE71fpCA6V8kAd8KSyvmoqutO7BOKucQ2-PFoKVbXF3yO6_Cbz_so_aem_AQI4kNkxuSnCjf6lXY2WrJViQr51OK6eaRb2dWwU3-WhoH5OmEQHp0vlZMUztz572RF_nEl3VrcnzKQ3qCIR8wQ0&h=AT06XS0aEL-1e8xEuyzAN8-KvyAxxjVjbetzLBiohDzPxkmgEHAjZJadWJIC30FtlsieyZ0_DZbuOGJNpaRcOhh8iNILnrv5gd4V4MC1O0kOgiHlVSVi4PCRCF4SQx8LB5nR&__tn__=-UK*F&c[0]=AT3uQIQHp-4ffk4VnAANLw4M3tt9D4FE5wnO1FUJK3Z3-OUq6ZK4S43ppijqF7uSAVOaJPloA9v-HEqKltLZdCcWOM9gGfm35hBFtS5WagcIaUhqk39X1R1lTHWW1PssHCrnUqEuH92oSYxDxABV8BkV6G3jU_taxsIredV9mnJJxM4DQS6XbgtTZvtOWcFt2ZMc5YlKfHm8T6XuR5oT87qKtohMjOcD5MCu",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
    "id": "576fe0f874c1",
    "source_id": "aquadf",
    "source": "台灣養殖漁業發展基金會",
@@ -6585,22 +6474,6 @@
    "priority": false,
    "title": "https://bit.ly/44rjEdw",
    "url": "https://bit.ly/44rjEdw?fbclid=IwAR2ZoW0TJ8fDtbpEAp-hiLcUviMrSIj8IEBY4HtaSwm5VWknoBNxrZisyXk",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "食育"
-   ]
-  },
-  {
-   "id": "7020a2a5677f",
-   "source_id": "aquadf",
-   "source": "台灣養殖漁業發展基金會",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "認識國產水產品及營養",
-   "url": "https://sites.google.com/aquadf.org.tw/fishknowledge/認識國產水產品及營養",
    "date": "2026-12-15T20:15:51+08:00",
    "first_seen": "2026-12-15T20:15:51+08:00",
    "tags": [
@@ -7100,22 +6973,6 @@
     "日本趨勢",
     "通路趨勢",
     "水產"
-   ]
-  },
-  {
-   "id": "d2b19d3ca743",
-   "source_id": "japannewsbreak",
-   "source": "日本即時快訊",
-   "topic": "sales",
-   "lang": "zh",
-   "priority": false,
-   "title": "彩虹社「Cookie Palette」周邊12/14開賣！アルス・アルマル、魁星、椎名唯華等6人化身餅乾風，壓克力立牌、琺瑯風馬克杯全8款",
-   "url": "https://japannewsbreak.com.tw/article/Wdhq52I8/",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "日本趨勢",
-    "通路趨勢"
    ]
   },
   {
@@ -8149,22 +8006,6 @@
    ]
   },
   {
-   "id": "1b7b1cf17b8a",
-   "source_id": "tycg-food",
-   "source": "桃園市食安 教育訓練",
-   "topic": "edu",
-   "lang": "zh",
-   "priority": false,
-   "title": "本市食享冰箱地圖",
-   "url": "https://www.google.com/maps/d/edit?mid=1Jh1gfvQwdEcj4fdWC3gkKuGQTmQk8M0&ll=25.052581875199934%2C121.21034579999997&z=11",
-   "date": "2026-12-15T20:15:51+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "食安",
-    "教育訓練"
-   ]
-  },
-  {
    "id": "2f4006feeaca",
    "source_id": "tycg-food",
    "source": "桃園市食安 教育訓練",
@@ -8274,6 +8115,22 @@
    "first_seen": "2026-12-16T07:17:57+08:00",
    "tags": [
     "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "d2b19d3ca743",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "彩虹社「Cookie Palette」周邊12/14開賣！アルス・アルマル、魁星、椎名唯華等6人化身餅乾風，壓克力立牌、琺瑯風馬克杯全8款",
+   "url": "https://japannewsbreak.com.tw/article/Wdhq52I8/",
+   "date": "2026-12-13T17:10:00+08:00",
+   "first_seen": "2026-12-16T09:00:38+08:00",
+   "tags": [
+    "日本趨勢",
     "通路趨勢"
    ]
   },
@@ -8573,7 +8430,7 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-16T09:00:38+08:00"
   },
   "tfrin": {
    "ok": true,
@@ -8650,7 +8507,7 @@
    "how": "html",
    "count": 6,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-16T09:00:38+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -8720,7 +8577,7 @@
    "how": "rss",
    "count": 8,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-16T09:00:38+08:00"
   },
   "fae": {
    "ok": true,
@@ -8734,7 +8591,7 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-16T09:00:38+08:00"
   },
   "osakana": {
    "ok": true,
@@ -8769,7 +8626,7 @@
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-16T09:00:38+08:00"
   },
   "welabar": {
    "ok": true,
@@ -8797,8 +8654,8 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-16T09:00:38+08:00"
   }
  },
- "updated": "2026-12-16T08:24:17+08:00"
+ "updated": "2026-12-16T09:00:38+08:00"
 }
