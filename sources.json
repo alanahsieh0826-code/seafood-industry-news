@@ -352,7 +352,9 @@
         "水產",
         "原料行情"
       ],
-      "lang": "zh"
+      "lang": "zh",
+      "type": "link",
+      "note": "網站擋自動抓取(HTTP 429)，請手動瀏覽"
     },
     {
       "id": "foodiedu",
