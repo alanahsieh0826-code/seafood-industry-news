@@ -1,6 +1,528 @@
 {
  "items": [
   {
+   "id": "064f488e3827",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "關東煮品項⚡️快閃優惠8折起",
+   "url": "https://www.green-n-safe.com/Activity/Content?id=108",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安"
+   ]
+  },
+  {
+   "id": "c7b58d633168",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "老爺爺傳統天婦羅(6片)【優惠期間：12/17-12/20】",
+   "url": "https://www.green-n-safe.com/Products/Content?id=FFZ0037JPCA",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安"
+   ]
+  },
+  {
+   "id": "b40f522bdf96",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "出雲鮮魚竹輪【優惠期間：12/17-12/20】",
+   "url": "https://www.green-n-safe.com/Products/Content?id=FFZ0038JPCA",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安",
+    "水產"
+   ]
+  },
+  {
+   "id": "6a1b98d84d98",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00投稿 《無料公開中》＜タコ博士水産奮闘記＞１６ 天皇陛下のヒラメを寝ずの番",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700601_01&serialization_id=544",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "6e2cba019539",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 投稿 2026年12月17日 05:00 投稿 カキ、堅実な消費で業界を支援 斃死・生育、各地バラつき 昨年と異なる海洋環境 今年もカキの旬の季節がやってきた。昨年、養殖マガキは瀬戸内海を中心に各地で大量斃（へい）死が起きたとされ、一部では「災害級の被害状況」とまで表現されるなど、生産者をはじめ関係者は大きな被害を受けた…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_01&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "ea7332c0dfcc",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "カキ特集２０２６ 今年もカキの旬の季節がやってきた。昨年、養殖マガキは瀬戸内海を中心に各地で大量斃（へい）死が起きたとされ、一部では「災害級の被害状況」とまで表現されるなど、生産者をはじめ関係者は大きな被害を受けた…",
+   "url": "https://www.suikei.co.jp/feature-news?feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "bb55ce51cb50",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 厚岸 前年並みで推移 金額８％減の６．３億円",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_02&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "c47205978968",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 宮城 生産目標むき身９５０トン、生育順調で浜値も堅調推移",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_03&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "72ec995fe0d5",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 岩手 全般に生育不良目立つ年に、今後の復調に期待",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_04&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "a14d59813d6e",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 三重 安全・安心なカキ生産 白く、大きく、ふっくら",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_05&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "000418ebecd4",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 広島 カキ斃死 西部～東部まで全域 海底環境改善など取り組み",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_06&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "c10c38cbe7e8",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 岡山 例年並みの斃死割合 環境保全など取り組み",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_07&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "38984717d4de",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月17日 05:00 2026年12月17日 05:00 投稿 カキ産地動向 兵庫 地域にとっても重要なカキ 順調に冷え込み成育進む",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121700201_08&feature_id=495",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "68f14e89327a",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "116-01-01~116-02-14 食農快閃團—春遊篇 苗栗縣 農村發展及水土保持署",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=news&sub_theme=event_info&id=35998",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "44ba09454720",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-09~116-02-01 🍓美麗田農園 Plus打造白石湖特色農遊！🍓 臺北市 臺北市政府產業發展局",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=news&sub_theme=event_info&id=35701",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "f106731ab12f",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-06~115-12-27 內湖清香休閒農場草莓開採囉！ 12月還有蘿蔔、桶柑、小番茄接力登場！ 臺北市 臺北市政府產業發展局",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=news&sub_theme=event_info&id=35609",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "02c6d90ed4c5",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "食農教育推動方向及實務解析 報名日期：115-12-16~116-01-04 開課日期：116-01-11~116-01-11 彰化縣 臺中區農業改良場、彰化縣政府",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=news&sub_theme=class_info&id=36011",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "69ff9ca20c53",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "食農教育專業人員在職培訓課程 報名日期：115-12-15~115-12-20 開課日期：115-12-22~115-12-22 桃園市 茶及飲料作物改良場",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=news&sub_theme=class_info&id=36010",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "eb5ed455d229",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "臺中食農小知識報您哉｜營養均衡",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=topics&sub_theme=knowledge&id=5084",
+   "date": "2026-12-17T08:57:09+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "5158828371c1",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "不用蜜蜂也能重現麥蘆卡蜂蜜的抗菌特性！英國研究透過酵素改良純素蜂蜜配方",
+   "url": "https://www.foodnext.net/science/machining/paper/6351215197",
+   "date": "2026-12-17T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "27dc1f940197",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Norwegian Seafood Council prioritizes Japan, South Korea as pelagic marketing budget shrinks",
+   "url": "https://www.undercurrentnews.com/2026/12/16/norwegian-seafood-council-prioritizes-japan-south-korea-as-pelagic-marketing-budget-shrinks/",
+   "date": "2026-12-17T07:30:58+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "6b8531bc56e3",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japanese sushi giant adds kuruma shrimp to growing aquaculture portfolio",
+   "url": "https://www.undercurrentnews.com/2026/12/16/japanese-sushi-giant-adds-kuruma-shrimp-to-growing-aquaculture-portfolio/",
+   "date": "2026-12-17T07:19:22+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "183c217d61ff",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "China’s Jiangsu produces first trout eggs for offshore farming",
+   "url": "https://www.undercurrentnews.com/2026/12/16/chinas-jiangsu-produces-first-trout-eggs-for-offshore-farming/",
+   "date": "2026-12-17T07:00:15+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "962dfc8a75c4",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japanese researchers produce king salmon sperm in 6 months using surrogate trout",
+   "url": "https://www.undercurrentnews.com/2026/12/16/japanese-researchers-produce-king-salmon-sperm-in-6-months-using-surrogate-trout/",
+   "date": "2026-12-17T06:56:41+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "d0dcbcdfe0f0",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US court clears path for $2.3m ‘wrongful termination’ lawsuit against Pacific Seafood",
+   "url": "https://www.undercurrentnews.com/2026/12/16/us-court-clears-path-for-2-3m-wrongful-termination-lawsuit-against-pacific-seafood/",
+   "date": "2026-12-17T02:09:42+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "法規"
+   ]
+  },
+  {
+   "id": "04c03011e06d",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Kaldvik secures upsized equity raise ahead of takeover by Ode owners",
+   "url": "https://www.undercurrentnews.com/2026/12/16/kaldvik-secures-upsized-equity-raise-ahead-of-takeover-by-ode-owners/",
+   "date": "2026-12-17T01:54:48+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "4f784c449889",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US wholesale prices: Tight availability squeezes Pacific cod loins; end-of-year holidays boost live lobster",
+   "url": "https://www.undercurrentnews.com/2026/12/16/us-wholesale-prices-tight-availability-squeezes-pacific-cod-loins-end-of-year-holidays-boost-live-lobster/",
+   "date": "2026-12-17T01:48:54+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "dee0bf055a49",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "First Nations pressure Canada to reverse course on British Columbia salmon-farming ban",
+   "url": "https://www.undercurrentnews.com/2026/12/16/first-nations-pressure-canada-to-reverse-course-on-british-columbia-salmon-farming-ban/",
+   "date": "2026-12-17T01:40:37+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "0e367f3c3227",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Canadian decision ensures Clearwater keeps shrimp, halibut quotas through First Nations partnership",
+   "url": "https://www.undercurrentnews.com/2026/12/16/canadian-decision-ensures-clearwater-keeps-shrimp-halibut-quotas-through-first-nations-partnership/",
+   "date": "2026-12-17T00:54:10+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "9fc38e982af6",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US judge rejects constitutional challenge to Washington crab fleet monitoring",
+   "url": "https://www.undercurrentnews.com/2026/12/16/us-judge-rejects-constitutional-challenge-to-washington-crab-fleet-monitoring/",
+   "date": "2026-12-17T00:39:26+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "0382358ff656",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "【速報】フローズンアワード2026総選挙：グランプリは「AJINOMOTO ギョーザ」",
+   "url": "https://frozenfoodpress.com/2026/12/16/frozen-award-2026-grand-prix/",
+   "date": "2026-12-16T13:48:45+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "6718ced7ffbd",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "首里城最近的全服務度假飯店！「THE GRAND CASTLE NAHA SHURIJO by Hewitt Resort」2027年1月1日那霸品牌重塑開幕，睽違約10年「Grand Castle」回歸",
+   "url": "https://japannewsbreak.com.tw/article/Hj8K9YJB/",
+   "date": "2026-12-16T09:10:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "59648e90ecfa",
    "source_id": "dachan",
    "source": "大成",
@@ -865,6 +1387,71 @@
    ]
   },
   {
+   "id": "c41f46fa318c",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "橫濱港未來大摩天輪「Cosmo Clock 21」聖誕節12/24・25限定「優先搭乘券」！1車廂2,000日圓，現場特設帳篷販售、6個時段可選",
+   "url": "https://japannewsbreak.com.tw/article/87PWw0fQ/",
+   "date": "2026-12-16T09:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "d24a2c5893f9",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "三麗鷗傳說「草莓屋」2027年春移設山梨！田園調布初代草莓造型建築，變身「山梨草莓國王博物館」新地標",
+   "url": "https://japannewsbreak.com.tw/article/BiiIMP6i/",
+   "date": "2026-12-16T09:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "a126ee34163f",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "京都室町鰻魚飯三吃新店「京都すみやぐら 室町」開幕！3種高湯任選×8種佐料，國產鰻魚半尾2,880日圓起",
+   "url": "https://japannewsbreak.com.tw/article/DEFBGwMH/",
+   "date": "2026-12-16T09:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產"
+   ]
+  },
+  {
+   "id": "3b5d14b03237",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《原神》7.3版本紀念「雪国からのファンタジア」12/16～2027/1/16橫濱・札幌登場！SUKI+PLUS快閃店3會場開賣至冬國全新繪製周邊60種",
+   "url": "https://japannewsbreak.com.tw/article/v59YYYUD/",
+   "date": "2026-12-16T09:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "88cb6017cacf",
    "source_id": "fae",
    "source": "食農教育 (農業部)",
@@ -1019,6 +1606,170 @@
    "url": "https://www.foodnext.net/news/industry/paper/6731217854",
    "date": "2026-12-16T08:00:00+08:00",
    "first_seen": "2026-12-16T07:17:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "7cd7bd27ca22",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "「早安香禾蛋」動物用藥殘留違規遭下架！北市衛生局抽驗49件禽畜肉蛋品 移請外縣市追查源頭",
+   "url": "https://www.foodnext.net/news/newssafe/paper/6231218709",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "bc45d07c0a3a",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "政府協調增產為何沙拉油仍缺貨？消基會籲跨部會徹查供應鏈 建立價格監測與供應備援機制",
+   "url": "https://www.foodnext.net/news/newsnow/paper/6091218723",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "1b122fc28e9b",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "「台灣全民安全包」12/18起全家、全聯、萬家福開放預購！從常溫備糧到避難用品 民眾可依需求自行配置",
+   "url": "https://www.foodnext.net/news/newsnow/paper/6111218911",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "3eb60f883ae2",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "減糖、加蛋白質也會影響食品顏色！健康飲食趨勢如何改寫天然色素的配方設計？",
+   "url": "https://www.foodnext.net/science/additives/colorant/paper/6971214830",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "7eebd25ad29d",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "蔬食市場如何走向下一階段？從植物肉、原型食材到餐飲體驗的轉型",
+   "url": "https://www.foodnext.net/news/newstrack/paper/6971217735",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "47c914af07de",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "食品副產物與即期品只能報廢？從加工再製到數位媒合 把剩餘資源變成新生意",
+   "url": "https://www.foodnext.net/science/machining/paper/6591217773",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "551a03ad03f5",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "貨架上的競爭從包裝開始！從品牌識別到產品價值傳遞 看食品包裝如何創造差異化？",
+   "url": "https://www.foodnext.net/science/packing/paper/6111217816",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "產品包裝"
+   ]
+  },
+  {
+   "id": "32eba1d405ec",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "飲食教育不只在課堂！從料理實作到零售通路 飲食產業如何培養消費者的選食力？",
+   "url": "https://www.foodnext.net/life/education/paper/6591217878",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "食育"
+   ]
+  },
+  {
+   "id": "74e3db22a65b",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "食品包裝愈少愈環保？從減量設計到回收循環 找出兼顧保鮮與永續的解方",
+   "url": "https://www.foodnext.net/science/packing/paper/6351217892",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "產品包裝"
+   ]
+  },
+  {
+   "id": "638fcd9fada1",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "餐廳如何讓顧客願意一再上門？從娛樂互動到文化體驗 重新定義餐飲競爭力",
+   "url": "https://www.foodnext.net/news/industry/paper/6111217911",
+   "date": "2026-12-16T08:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
    "tags": [
     "食安",
     "通路趨勢"
@@ -1240,6 +1991,22 @@
    "first_seen": "2026-12-16T07:17:57+08:00",
    "tags": [
     "食育"
+   ]
+  },
+  {
+   "id": "6fa6c0df3413",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "吉卜力《心之谷》電影交響音樂會2027年3/14起東京・神戶・愛知3城登場！吉卜力作品首度全片放映×管弦樂團現場演奏，本名陽子現場演唱〈鄉村路〉",
+   "url": "https://japannewsbreak.com.tw/article/R07acDw3/",
+   "date": "2026-12-16T06:00:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
    ]
   },
   {
@@ -8823,6 +9590,22 @@
    ]
   },
   {
+   "id": "44ed67c2af90",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "神戶王子動物園×神戶風月堂聯名！大貓熊「旦旦」與無尾熊「いぶき」實拍照片迷你法蘭酥12/19開賣，每罐750日圓",
+   "url": "https://japannewsbreak.com.tw/article/DFsrIc75/",
+   "date": "2026-12-15T14:30:00+08:00",
+   "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "d81507de1336",
    "source_id": "foodnext",
    "source": "食力",
@@ -9157,23 +9940,6 @@
     "法規",
     "日本趨勢"
    ]
-  },
-  {
-   "id": "28d667dc52a6",
-   "source_id": "jfa",
-   "source": "日本水産庁",
-   "topic": "production",
-   "lang": "ja",
-   "priority": true,
-   "title": "国際原子力機関(IAEA)により実施された分析機関間比較(ILC)の報告書の公表",
-   "url": "https://www.jfa.maff.go.jp/j/press/kenkyu/260917.html",
-   "date": "2026-09-17T13:00:00+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "法規",
-    "日本趨勢"
-   ]
   }
  ],
  "status": {
@@ -9182,84 +9948,84 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T09:00:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "tfrin": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 11,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
-   "count": 22,
+   "count": 21,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 6,
    "error": null,
-   "at": "2026-12-16T09:00:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -9269,53 +10035,53 @@
    "at": "2026-12-15T20:15:51+08:00"
   },
   "uni": {
-   "ok": true,
-   "how": "html",
-   "count": 15,
-   "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "HTTP Error 504: Gateway Timeout",
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 18,
+   "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -9329,28 +10095,28 @@
    "how": "rss",
    "count": 8,
    "error": null,
-   "at": "2026-12-16T09:00:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "fae": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T09:00:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "tfda": {
    "ok": false,
@@ -9371,28 +10137,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T09:00:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-16T08:24:17+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "tfif": {
    "ok": false,
@@ -9406,22 +10172,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T09:00:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "dachan": {
    "ok": true,
    "how": "html",
    "count": 23,
    "error": null,
-   "at": "2026-12-16T09:07:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-16T09:07:38+08:00"
+   "at": "2026-12-17T08:57:09+08:00"
   }
  },
- "updated": "2026-12-16T09:07:38+08:00"
+ "updated": "2026-12-17T08:57:09+08:00"
 }
