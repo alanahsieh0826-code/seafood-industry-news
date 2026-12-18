@@ -1,6 +1,370 @@
 {
  "items": [
   {
+   "id": "9b41be00cf89",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 投稿 2026年12月18日 05:00 投稿 商業捕鯨再開から７年 安定供給と資源管理を武器に 令和の食卓への定着模索 ２０１９年７月、日本が国際捕鯨委員会（ＩＷＣ）を脱退し、商業捕鯨の再開へと大きくかじを切ってから７年が経過した。実に３０年以上に及ぶモラトリアム（一時停止）と調査捕鯨の時代を経て、再スタートを切っ…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800201_01&feature_id=496",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "b4820b6495ef",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 投稿 2026年12月18日 05:00 投稿 ＜海と紡ぐ 持続可能な国アイルランド＞１３ 調達を多様化しつつ新事業も アトランティック・ドーン社",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800601_01&serialization_id=545",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "60cc5caf6eff",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 投稿 2026年12月18日 05:00 投稿 ＜世界をめぐる『鍵』＞１１ 冷凍寿司エビ爆誕まで（上） 小さな積み重ねで効率改善",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800601_03&serialization_id=547",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "e830bd4b434c",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 2026年12月18日 05:00 投稿 日本小型捕鯨協会 今期はミンク７０頭、ツチ１７頭捕獲 新たに牡鹿捕鯨を設立",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800201_02&feature_id=496",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "be66a98e2f37",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 2026年12月18日 05:00 投稿 日本鯨類研究所・松岡耕二理事に聞く 衛星標識の拡充で回遊解明へ 鯨類資源調査の現状と展望",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800201_03&feature_id=496",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "6e856e93bea2",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 2026年12月18日 05:00 投稿 浜口尚名誉教授に聞く アイスランド捕鯨、来年の操業は不明",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800201_04&feature_id=496",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "9b58628983a9",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 2026年12月18日 05:00 投稿 クジラプリンセス・西岡さんに聞く 海のジビエを橋渡しする、生産者・ユーザー双方に応え",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800201_05&feature_id=496",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "41bc7b1943b1",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月18日 05:00 2026年12月18日 05:00 投稿 山口・長門市公式チャンネル 鯨文化と青海島の魅力発信 タサン志麻さんの動画公開",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026121800201_06&feature_id=496",
+   "date": "2026-12-18T08:40:32+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "7361e1758bfe",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "「早安香禾蛋」藥物殘留超標、來源牧場遭暫停標章資格！動物福利標章如何管理蛋品安全？動社將強化4大監督機制",
+   "url": "https://www.foodnext.net/news/newssafe/paper/6731219654",
+   "date": "2026-12-18T08:00:00+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "a426b28c6b65",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "China challenges Chile-Belgium bid to host high seas treaty secretariat",
+   "url": "https://www.undercurrentnews.com/2026/12/17/china-challenges-chile-belgium-bid-to-host-high-seas-treaty-secretariat/",
+   "date": "2026-12-18T06:32:22+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "ebab399d7e97",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan overtakes Norway in mackerel exports to Vietnam as Atlantic costs bite",
+   "url": "https://www.undercurrentnews.com/2026/12/17/japan-overtakes-norway-in-mackerel-exports-to-vietnam-as-atlantic-costs-bite/",
+   "date": "2026-12-18T06:30:40+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "de25d1d4817a",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "New Zealand considers early southern bluefin quota hike as commercial catches slump",
+   "url": "https://www.undercurrentnews.com/2026/12/17/new-zealand-considers-early-southern-bluefin-quota-hike-as-commercial-catches-slump/",
+   "date": "2026-12-18T06:25:49+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "7307336cd5a0",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "South Korea’s seafood exports set to top $3.5bn for first time despite November mackerel slump",
+   "url": "https://www.undercurrentnews.com/2026/12/17/south-koreas-seafood-exports-set-to-top-3-5bn-for-first-time-despite-november-mackerel-slump/",
+   "date": "2026-12-18T06:19:18+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "2e37cf43cce2",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan’s Ichimasa advances cell-cultured surimi research with gel production",
+   "url": "https://www.undercurrentnews.com/2026/12/17/japans-ichimasa-advances-cell-cultured-surimi-research-with-gel-production/",
+   "date": "2026-12-18T05:43:46+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "688b6d8066bd",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "フローズンアワード・特別賞にケイエス冷凍食品「ちびころバーグ バーベキューソース」など3品",
+   "url": "https://frozenfoodpress.com/2026/12/17/frozen-award-2026-special-prize/",
+   "date": "2026-12-18T05:00:46+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "ffda920ec0a9",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Diving euro compounds woes for EU pollock buyers with PBO block prices still rising",
+   "url": "https://www.undercurrentnews.com/2026/12/17/diving-euro-compounds-woes-for-eu-pollock-buyers-with-pbo-block-prices-still-rising/",
+   "date": "2026-12-18T01:59:49+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "647a54ce2a29",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US broadliner Sysco closes $29bn Jetro Restaurant Depot acquisition",
+   "url": "https://www.undercurrentnews.com/2026/12/17/us-broadliner-sysco-closes-29bn-jetro-restaurant-depot-acquisition/",
+   "date": "2026-12-18T01:56:19+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "25f4d59a285e",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Shrimp welfare activists target Lidl’s US headquarters as pressure on retailers grow",
+   "url": "https://www.undercurrentnews.com/2026/12/17/shrimp-welfare-activists-target-lidls-us-headquarters-as-pressure-on-retailers-grow/",
+   "date": "2026-12-18T01:54:34+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "1e064a235856",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US seafood industry set to benefit from increase in H-2B worker visas for 2027",
+   "url": "https://www.undercurrentnews.com/2026/12/17/us-seafood-industry-set-to-benefit-from-increase-in-h-2b-worker-visas-for-2027/",
+   "date": "2026-12-18T01:48:40+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "14fc5abb6191",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Canadian lobster harvesters hold on to catches in anticipation of dock price hike",
+   "url": "https://www.undercurrentnews.com/2026/12/17/canadian-lobster-harvesters-hold-on-to-catches-in-anticipation-of-dock-price-hike/",
+   "date": "2026-12-18T01:43:46+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "cb302d2a290b",
+   "source_id": "mirai",
+   "source": "未來流通研究所",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【DataCube】2026年11月台灣20大電商平台流量衰退8.5%",
+   "url": "https://www.mirai.com.tw/traffic-to-taiwan-top-20-e-commerce-platforms-declined-by-8-5-in-november-2026/",
+   "date": "2026-12-17T20:13:23+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "通路趨勢",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "ebe0c9f4a8d7",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "ダントツ５万5,652票！でグランプリ「AJINOMOTO〈ギョーザ〉」～フローズンアワード2026総選挙",
+   "url": "https://frozenfoodpress.com/2026/12/17/froawa-gyoza-2026/",
+   "date": "2026-12-17T17:30:08+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
    "id": "d3b72f35accc",
    "source_id": "umios",
    "source": "Umios 海望達",
@@ -498,6 +862,54 @@
    "url": "https://www.foodnext.net/science/machining/paper/6351215197",
    "date": "2026-12-17T08:00:00+08:00",
    "first_seen": "2026-12-17T08:57:09+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "c2310a6292b1",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "梁社漢金牌牛肉湯居家輕鬆煮 料理彈性便利性獲網友一致好評",
+   "url": "https://www.foodnext.net/life/recipes/lunch/paper/6111219311",
+   "date": "2026-12-17T08:00:00+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "5a3fe2550810",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "外送平台下一個10年如何成長？Uber Eats從王品會員串接、大苑子外帶自取深化「夥伴經濟」",
+   "url": "https://www.foodnext.net/news/industry/paper/6231219509",
+   "date": "2026-12-17T08:00:00+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "996ad372790e",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "foodpanda外帶自取訂單成長92％！2027年聚焦數據經營、獨家商品與配送效率3大成長策略",
+   "url": "https://www.foodnext.net/news/industry/paper/6091219628",
+   "date": "2026-12-17T08:00:00+08:00",
+   "first_seen": "2026-12-18T08:40:32+08:00",
    "tags": [
     "食安",
     "通路趨勢"
@@ -10153,88 +10565,88 @@
  ],
  "status": {
   "fa": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-17T10:43:19+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "tfrin": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-17T10:43:19+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "nichirei": {
-   "ok": true,
-   "how": "html",
-   "count": 11,
-   "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "HTTP Error 503: Service Temporarily Unavailable",
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 21,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "lopia": {
-   "ok": true,
-   "how": "html",
-   "count": 6,
-   "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -10248,49 +10660,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 25,
+   "count": 24,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -10301,31 +10713,31 @@
   },
   "foodiedu": {
    "ok": true,
-   "how": "html",
-   "count": 11,
+   "how": "rss",
+   "count": 8,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "fae": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-17T10:43:19+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "tfda": {
    "ok": false,
@@ -10346,28 +10758,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "tfif": {
    "ok": false,
@@ -10381,22 +10793,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "dachan": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-17T10:43:19+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 23,
+   "error": null,
+   "at": "2026-12-18T08:40:32+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-17T10:43:19+08:00"
+   "at": "2026-12-18T08:40:32+08:00"
   }
  },
- "updated": "2026-12-17T10:43:19+08:00"
+ "updated": "2026-12-18T08:40:32+08:00"
 }
