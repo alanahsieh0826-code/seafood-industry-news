@@ -1,6 +1,366 @@
 {
  "items": [
   {
+   "id": "da8707d08579",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "大麻飲品在美國不能隨便賣了！聯邦新規收緊THC含量限制 零售通路與供應鏈面臨重整",
+   "url": "https://www.foodnext.net/news/newsnation/paper/6231219004",
+   "date": "2026-12-21T08:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "b97a8a83fb9f",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "國家運輸安全調查委員會檢送該會「臺灣水路安全統計報告2016-2025」 115-12-18",
+   "url": "https://www.fa.gov.tw/view.php?theme=Announcement_Info&subtheme=&id=630",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
+   "id": "def768598acb",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "有機東方美人茶禮盒(3盒/6罐)",
+   "url": "https://www.green-n-safe.com/Products/Content?id=UAA2848A",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安"
+   ]
+  },
+  {
+   "id": "f7ab582eddaa",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "GREEN & SAFE 料理教室-菜尾湯-山海樓聯名(快速上桌) 菜尾湯-山海樓聯名 在昔日老台菜的筵席記憶中，欲求得一碗頂級菜尾湯，得先辦起整桌豐盛佳餚。GREEN & SAFE 攜手米其林一星山海樓，重現總舖師「合味」工藝，將惜食人情昇華為「全席精華一品匯」。一鍋匯聚六大名菜精華：古味醰肉的脂香、五柳枝魚的解膩酸甜、清湯四寶的鮮美清潤、紅燒海鮮羹的滑順甘甜、扁魚春捲的焦香鑊氣，以及紅燒烏參的彈牙奢華。六道手路大菜歷經 4 小時慢火細熬，將酸、甜、鹹、香層層疊加並完美收斂。入口微酸開胃、尾韻鮮醇回甘，盡攬辦桌溫情與星級手路，為團圓佳節獻上豐盛饗宴。",
+   "url": "https://www.green-n-safe.com/Recipe/Content?id=142",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安",
+    "水產"
+   ]
+  },
+  {
+   "id": "f35cfa47e8a2",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 投稿 2026年12月21日 05:00 投稿 阿部善商店、創業１００周年 果敢な挑戦、成長の原動力に 宮城・塩釜市に本拠を置く揚げカマボコの（株）阿部善商店が今年１２月で創業１００周年を迎えた。３代目・阿部善久社長にこみ上げるのは感謝の念。困難はいつの時代も絶えなかった。それでも有力製造元へと成長…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_01&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "cbbb05534798",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "阿部善商店１００周年特集 宮城・塩釜市に本拠を置く揚げカマボコの（株）阿部善商店が今年１２月で創業１００周年を迎えた。３代目・阿部善久社長にこみ上げるのは感謝の念。困難はいつの時代も絶えなかった。それでも有力製造元へと成長…",
+   "url": "https://www.suikei.co.jp/feature-news?feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "417c0b083e88",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 2026年12月21日 05:00 投稿 これが売れ筋！ 通年商品「手づくり 金練り」 独自技術「坐り」で絶妙食感",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_02&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "051db42b56fd",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 2026年12月21日 05:00 投稿 これが売れ筋！ おでんセット「塩竈おでん」 １１種１４個とカキのうま味ダシスープ",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_03&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "565d7d56528b",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 2026年12月21日 05:00 投稿 これが売れ筋！ レトルト製品「仙台塩おでん」 仙台名物の牛タン、笹カマボコなど５種を牛テール風スー…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_04&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "3db5a810dc0c",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 2026年12月21日 05:00 投稿 これが売れ筋！ 缶詰「塩竈おでん缶」「田代島おでんにゃん」 ７種８個をカキスープで、デザイン缶も多…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_05&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "126d1d0525c3",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 2026年12月21日 05:00 投稿 これが売れ筋！ 酒類・飲料「塩竈ビール」「塩竈ジンジャーエール」 サツマ揚げによく合うビール",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_06&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "1e13cf7fc869",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月21日 05:00 2026年12月21日 05:00 投稿 これが売れ筋！ ブルーインパルス「ブルーインパルスサイダー」",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122100601_07&feature_id=497",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "8ca22d260b09",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "臺中市政府農業局",
+   "url": "https://fae.moa.gov.tw/search.php?search_full[keyword]=臺中市政府農業局",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "546bf46796de",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "食農小知識報您哉｜食當季-秋天到了，家裡餐桌上有哪些在地農產呢？",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=topics&sub_theme=knowledge&id=5069",
+   "date": "2026-12-21T07:54:21+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "6f3549ecd4ca",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Russian firms launch live crab vessels as Chinese imports top $1bn",
+   "url": "https://www.undercurrentnews.com/2026/12/20/russian-firms-launch-live-crab-vessels-as-chinese-imports-top-1bn/",
+   "date": "2026-12-21T06:23:43+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "a6d3b043800c",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Soaring surimi costs squeeze South Korean processors as selling prices fail to keep pace",
+   "url": "https://www.undercurrentnews.com/2026/12/20/soaring-surimi-costs-squeeze-south-korean-processors-as-selling-prices-fail-to-keep-pace/",
+   "date": "2026-12-21T06:22:06+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "a0ab42edcf06",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan considers up to 26% cut to flying squid quota, mid-season increases",
+   "url": "https://www.undercurrentnews.com/2026/12/20/japan-considers-up-to-26-cut-to-flying-squid-quota-mid-season-increases/",
+   "date": "2026-12-21T06:18:58+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "1d61d6ca17ef",
+   "source_id": "mirai",
+   "source": "未來流通研究所",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【DataCube】台灣小家庭消費規模首度突破3兆元",
+   "url": "https://www.mirai.com.tw/spending-by-small-households-in-taiwan-has-surpassed-nt3-trillion-for-the-first-time/",
+   "date": "2026-12-21T00:40:16+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "通路趨勢",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "74b72b3fd16e",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "フローズンアワード：テーブルマーク”裏PR”三連覇！、ドラマ出演カムバックさん、宮城弥生さんも懇親会出席",
+   "url": "https://frozenfoodpress.com/2026/12/18/frozen-award-uraawa-konshinkai/",
+   "date": "2026-12-20T13:43:53+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "327764e32ff9",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "福岡太宰府天滿宮12/20～2027/5/9「神戶智行―千年を描く―」展！日本畫家花10年繪製的24面紙門畫，首度以收入文書館的原貌公開",
+   "url": "https://japannewsbreak.com.tw/article/q5t7zKHQ/",
+   "date": "2026-12-20T12:53:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "30f3a9afd51f",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "わよう『発酵 まめどら六彩』（福井県）：冷食番長タケムラダイ 〜ご当地冷凍食品☆全国制覇への道～👣第９３歩",
+   "url": "https://frozenfoodpress.com/2026/12/18/takemura-dai-93/",
+   "date": "2026-12-20T11:00:13+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "a92cf0c0ce94",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "廣島「肉肉祭祭2027」1/29～31登場！全日本約50家名店齊聚HIROSHIMA GATE PARK，世羅牛串、千屋牛牛排、博多牛腸鍋等100種以上肉料理，免費入場",
+   "url": "https://japannewsbreak.com.tw/article/gHXpgb8I/",
+   "date": "2026-12-20T10:46:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "d4259e18e017",
    "source_id": "foodnext",
    "source": "食力",
@@ -31,6 +391,183 @@
    "tags": [
     "食安",
     "通路趨勢"
+   ]
+  },
+  {
+   "id": "84bd7a4e7f90",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "普發1萬元如何轉化為品牌業績？餐飲零售業從短期商機到長期經營的4大策略",
+   "url": "https://www.foodnext.net/column/columnist/paper/6111219911",
+   "date": "2026-12-20T08:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "fadad7dedc5c",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "從市值140億美元到股價重挫99.9％！Beyond Meat更換執行長、再裁員7％ 植物肉先驅如何自救？",
+   "url": "https://www.foodnext.net/news/newsnation/paper/6611219961",
+   "date": "2026-12-20T08:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "f039c0a4abff",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《明日方舟：終末地》×Harapecolab琥珀糖「こうぶつヲカシ」12/16～2027/1/19限期預購！遊戲裡的青鐵・赤銅・紫晶礦物變成能吃的點心，配合銀座三越快閃店推出",
+   "url": "https://japannewsbreak.com.tw/article/sEwRK4ft/",
+   "date": "2026-12-19T18:15:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "d1bb3506d5cb",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "千葉成田山解謎之旅12/18開跑！「なぞ旅-NAZOTABI- 成田山編」用手機追蹤神祕蒙面創作者「N」，漫步新勝寺與表參道約1.5公里",
+   "url": "https://japannewsbreak.com.tw/article/dBw2EaXQ/",
+   "date": "2026-12-19T15:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "db251d7aba5d",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "光之美少女「プリティストア出張店 in OIOI」12/25～2027/1/4神奈川海老名丸井登場！《Suite光之美少女♪》15週年×《魔法使光之美少女！》10週年全新繪製周邊",
+   "url": "https://japannewsbreak.com.tw/article/TRbmrcEn/",
+   "date": "2026-12-19T14:30:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "a0bfda2257e3",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "「台樂蛋糕」聖誕限定「古早味蛋糕史多倫」12/22～27登場！埼玉Ario上尾・川口店開賣，鬆軟蛋糕體揉入滿滿果乾",
+   "url": "https://japannewsbreak.com.tw/article/ME1a6HL1/",
+   "date": "2026-12-19T14:19:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "be1ff8225cc3",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "東京御茶之水車站限定扭蛋「オチャノバカプセル Vol.4」12/21開賣！甲斐みのり監修「建築」主題，聖橋、神田明神等5款壓克力鑰匙圈",
+   "url": "https://japannewsbreak.com.tw/article/sA8gFFb0/",
+   "date": "2026-12-19T13:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "691c34799588",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "北海道新雪谷比羅夫「#肉といえば松田」冬季限定餐車12/20登場！和牛夏多布里昂炸牛排三明治進駐「NISEKO HIRAFU APRÈS SKI VILLAGE」",
+   "url": "https://japannewsbreak.com.tw/article/AEj5OUV4/",
+   "date": "2026-12-19T12:05:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "ed51f78a120c",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "BTS等9組48位K-POP藝人齊聚！體驗型藝術展「D'FESTA THE ORIGIN in TOKYO」2027/1/8～3/28東京原宿開展 全球首度公開8種新互動體驗",
+   "url": "https://japannewsbreak.com.tw/article/5IJrVb9i/",
+   "date": "2026-12-19T10:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "4e4b60071da3",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "北海道冬季新伴手禮！雪人造型牛奶糖菓「みるくのゆき」12/19起新千歲機場等地陸續開賣，甜菜糖×牛奶的酥鬆口感",
+   "url": "https://japannewsbreak.com.tw/article/Bd9HwxBm/",
+   "date": "2026-12-19T10:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "73e4840e46ba",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本燒肉吃到飽「上村牧場」聖誕限定12/23～25登場！全日本11家門市，和牛烤牛肉吃到飽，第一盤聖誕風擺盤",
+   "url": "https://japannewsbreak.com.tw/article/STOoEOua/",
+   "date": "2026-12-19T10:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "原料行情"
    ]
   },
   {
@@ -81,6 +618,54 @@
     "水產",
     "原料行情",
     "日本趨勢"
+   ]
+  },
+  {
+   "id": "ad74f231c6a3",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "7-ELEVEN《玩具總動員》一番賞2026/12/19日本開抽！「Toys' Glorious Memories」重現胡迪、翠絲、紅心跳舞名場面，最後賞是約30cm三眼怪存錢筒",
+   "url": "https://japannewsbreak.com.tw/article/138423Zg/",
+   "date": "2026-12-19T09:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "ab8747c408f8",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本單車App「PEDAL QUEST」12/19新增7條實景3D路線！在家就能挑戰武嶺、北宜公路，還能夜騎首爾梨泰院、爬釜山荒嶺山",
+   "url": "https://japannewsbreak.com.tw/article/6PRcPhym/",
+   "date": "2026-12-19T09:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "9285d7d6618d",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本思夢樂「しまむらKYOTO」12/25起京都四條通期間限定開幕！思夢樂、Avail、Birthday三合一，滿5,000日圓送《勇者鬥惡龍》購物袋",
+   "url": "https://japannewsbreak.com.tw/article/PixJlF0n/",
+   "date": "2026-12-19T08:10:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
    ]
   },
   {
@@ -325,6 +910,22 @@
    ]
   },
   {
+   "id": "48671680e902",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "大阪Bluteon×hummel「2027 HAPPY BAG」12/22起線上預購！價值約3萬日圓只要20,000日圓，1/2・1/3於Asue Arena大阪比賽現場取貨",
+   "url": "https://japannewsbreak.com.tw/article/nxvjkODW/",
+   "date": "2026-12-18T18:08:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "4ff955d4fd88",
    "source_id": "japannewsbreak",
    "source": "日本即時快訊",
@@ -335,6 +936,38 @@
    "url": "https://japannewsbreak.com.tw/article/fD2mXzdF/",
    "date": "2026-12-18T18:00:00+08:00",
    "first_seen": "2026-12-20T09:19:54+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "6153441919d4",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《幽☆遊☆白書》全新手遊《頂上武術會 -BURNING SPIRIT-》12/18開放事前登錄！12/19～20「Jump Festa 2027」幕張展覽館送幽助等4角色原創貼紙",
+   "url": "https://japannewsbreak.com.tw/article/Bz4tTlIm/",
+   "date": "2026-12-18T18:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "a29933463193",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《賽馬娘 Pretty Derby》米浴球體關節人偶12/29起DOLK期間限定接單！附決勝服＋特雷森學園制服，秋葉原2店實物展示至1/31",
+   "url": "https://japannewsbreak.com.tw/article/jDzCd0CX/",
+   "date": "2026-12-18T18:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
    "tags": [
     "日本趨勢",
     "通路趨勢"
@@ -357,6 +990,22 @@
    ]
   },
   {
+   "id": "271cb0279944",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本潮流品牌WEGO新門市「WEGO TOKYO 台北中山店」2027/1/22南京西路開幕！2層樓約113坪，目標2030年以台北為中心開20店",
+   "url": "https://japannewsbreak.com.tw/article/ynJNei6t/",
+   "date": "2026-12-18T17:30:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "b51cfcf544a8",
    "source_id": "japannewsbreak",
    "source": "日本即時快訊",
@@ -367,6 +1016,70 @@
    "url": "https://japannewsbreak.com.tw/article/YIu3lhOP/",
    "date": "2026-12-18T17:00:00+08:00",
    "first_seen": "2026-12-20T09:19:54+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "c290e88c904b",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "銀座和光情人節2027「WAKO VALENTINE Chocolat Artisan 2027 Collection」1/14起登場！用巧克力重現銀座時計塔限量8座，甘王草莓×七味等和風水果香料生巧克力",
+   "url": "https://japannewsbreak.com.tw/article/buuWLDB1/",
+   "date": "2026-12-18T17:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "777adb830b01",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "鹿角巷THE ALLEY日本2027福袋12/26開賣！3,200日圓內含2,500日圓飲品券＋原創托特包＋4種茶包，數量限定",
+   "url": "https://japannewsbreak.com.tw/article/CpKXvN4k/",
+   "date": "2026-12-18T17:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "9be77b7e93aa",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "鎌倉小町通「KOMACHI ZA」12/20～1/20 GHODY快閃店！52TOYS開朗小幽靈和風空間＋DIY刺繡徽章，同棟外帶站「KOMACHI YA」推出GHODY關東煮",
+   "url": "https://japannewsbreak.com.tw/article/ueoHXTOa/",
+   "date": "2026-12-18T17:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "d7d3b77ca051",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "福岡博多運河城12/26～2027/1/31「稀人與100具人偶」解謎恐怖之旅！VR BASE TOKYO×VTuber團體GΔ59，2種VR體驗＋館內12道謎題",
+   "url": "https://japannewsbreak.com.tw/article/XLeke1xs/",
+   "date": "2026-12-18T17:00:00+08:00",
+   "first_seen": "2026-12-21T07:54:21+08:00",
    "tags": [
     "日本趨勢",
     "通路趨勢"
@@ -11243,88 +11956,88 @@
  ],
  "status": {
   "fa": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-20T09:19:54+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "tfrin": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-20T09:19:54+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 8,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 21,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
-   "count": 6,
+   "count": 5,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -11338,49 +12051,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
    "count": 8,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -11390,32 +12103,32 @@
    "at": "2026-12-16T08:24:17+08:00"
   },
   "foodiedu": {
-   "ok": false,
-   "how": "html",
-   "count": 0,
+   "ok": true,
+   "how": "rss",
+   "count": 8,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "fae": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-20T09:19:54+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "tfda": {
    "ok": false,
@@ -11436,28 +12149,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "tfif": {
    "ok": false,
@@ -11471,22 +12184,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "dachan": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-20T09:19:54+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 23,
+   "error": null,
+   "at": "2026-12-21T07:54:21+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-20T09:19:54+08:00"
+   "at": "2026-12-21T07:54:21+08:00"
   }
  },
- "updated": "2026-12-20T09:19:54+08:00"
+ "updated": "2026-12-21T07:54:21+08:00"
 }
