@@ -11956,88 +11956,88 @@
  ],
  "status": {
   "fa": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-21T09:30:11+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "tfrin": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-21T09:30:11+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 8,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 21,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 5,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -12051,49 +12051,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
    "count": 8,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -12107,28 +12107,28 @@
    "how": "html",
    "count": 11,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "fae": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-21T09:30:11+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "tfda": {
    "ok": false,
@@ -12149,28 +12149,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "welabar": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
-   "at": "2026-12-21T09:30:11+08:00"
+   "ok": true,
+   "how": "rss",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "tfif": {
    "ok": false,
@@ -12184,22 +12184,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "dachan": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-21T09:30:11+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 23,
+   "error": null,
+   "at": "2026-12-21T08:00:05+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-21T09:30:11+08:00"
+   "at": "2026-12-21T08:00:05+08:00"
   }
  },
- "updated": "2026-12-21T09:30:11+08:00"
+ "updated": "2026-12-21T08:00:05+08:00"
 }
