@@ -1,6 +1,104 @@
 {
  "items": [
   {
+   "id": "188e981fede7",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "新潟三條市寒假玩法整理！下田雪中露營、八木鼻雪景、看天鵝，三條咖哩拉麵＋嵐溪莊溫泉，雪天也有親子室內景點",
+   "url": "https://japannewsbreak.com.tw/article/KyTLEuGN/",
+   "date": "2026-12-23T09:03:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "78edcab68e5e",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "「たべっ子どうぶつLAND」快閃店2027/1/6～1/18登場東京銀座三越！動物餅乾福袋、獅子君首日見面會、4大拍照點",
+   "url": "https://japannewsbreak.com.tw/article/mXXRKFlq/",
+   "date": "2026-12-23T09:03:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "a0877864c137",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "甲羅本店「冬季螃蟹盡享祭」2027/1/6～2/28日本32家門市登場！帝王蟹炭烤＋雪蟹壽喜鍋會席、螃蟹釜飯御膳、平日限定螃蟹午間套餐一次吃",
+   "url": "https://japannewsbreak.com.tw/article/AaguJf5K/",
+   "date": "2026-12-23T09:00:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "982c8db4e991",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "伊右衛門 Café冬季限定新品開賣！「巧克力莓果抹茶聖代」「抹茶白巧克力拿鐵」登場，大阪LUCUA 1100・心齋橋與LaLaport福岡等日本6間門市販售",
+   "url": "https://japannewsbreak.com.tw/article/K0RZuZpM/",
+   "date": "2026-12-23T09:00:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "6185f2c31cab",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "JR京都伊勢丹「冬季美味北海道展」2027/1/3～18登場！睽違約8年壽司內用回歸，札幌沾麵、湯咖哩、海膽螃蟹便當等43品牌約900品項",
+   "url": "https://japannewsbreak.com.tw/article/pZXfThVG/",
+   "date": "2026-12-23T09:00:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "5d7a8d7707c3",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本藏壽司×Minecraft 1/8起全日本聯名！吃5盤玩扭蛋抽方塊造型周邊，「地獄熔岩鮭魚」等限定壽司與黃金方塊惠方卷登場",
+   "url": "https://japannewsbreak.com.tw/article/QJhkzQNl/",
+   "date": "2026-12-23T09:00:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
    "id": "bdb97f505eac",
    "source_id": "tfrin",
    "source": "水試所",
@@ -310,6 +408,38 @@
    ]
   },
   {
+   "id": "ef92e45d2979",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "三麗鷗美樂蒂、My Sweet Piano、花小兔、兔媽媽「ラニュイ」系列周邊12/26起日本7間むにゅぐるみパティオ門市開賣！布偶吊飾2,420日圓",
+   "url": "https://japannewsbreak.com.tw/article/robUMvRl/",
+   "date": "2026-12-22T18:00:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "d797dc18dec4",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本關東民鐵×台灣鐵道集章活動舉辦中至2027/2/14！第16屆免費參加，台灣7家鐵道公司加入，集滿台灣3站送限定資料夾＋認定證",
+   "url": "https://japannewsbreak.com.tw/article/kDBQEZ3F/",
+   "date": "2026-12-22T17:17:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "17a473afeefe",
    "source_id": "frozenfoodpress",
    "source": "冷凍食品新聞 Frozen Food Press",
@@ -452,6 +582,22 @@
    "tags": [
     "通路趨勢",
     "日本趨勢"
+   ]
+  },
+  {
+   "id": "8064dec52a5a",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "宮城石卷老牌溫泉全面翻新！「ゆ～とぴあ温泉 YU NO WA -湯の輪-」12/26開幕，自動Löyly「JUNGLE」三溫暖＋男女不同的鹽・礦泥蒸氣浴，平日門票1,100日圓",
+   "url": "https://japannewsbreak.com.tw/article/5o6OlkmA/",
+   "date": "2026-12-22T09:30:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
    ]
   },
   {
@@ -1122,6 +1268,23 @@
    "tags": [
     "冷凍食品",
     "冷鏈"
+   ]
+  },
+  {
+   "id": "a8d08c33bca5",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本平價鰻魚飯「名代 宇奈とと」台灣首店12/18台北忠孝開幕！首日早上7點就排隊、150組號碼牌全發完，鰻魚丼新台幣189元起",
+   "url": "https://japannewsbreak.com.tw/article/05wNMJGw/",
+   "date": "2026-12-21T16:30:00+08:00",
+   "first_seen": "2026-12-23T10:47:12+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產"
    ]
   },
   {
@@ -13179,88 +13342,88 @@
  ],
  "status": {
   "fa": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "tfrin": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 24,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 9,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 5,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -13274,49 +13437,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
    "count": 9,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -13327,31 +13490,31 @@
   },
   "foodiedu": {
    "ok": true,
-   "how": "rss",
-   "count": 8,
+   "how": "html",
+   "count": 11,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "fae": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "tfda": {
    "ok": false,
@@ -13372,28 +13535,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "tfif": {
    "ok": false,
@@ -13407,22 +13570,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "dachan": {
-   "ok": true,
-   "how": "html",
-   "count": 23,
-   "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-23T10:47:12+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T08:00:06+08:00"
+   "at": "2026-12-23T10:47:12+08:00"
   }
  },
- "updated": "2026-12-23T08:00:06+08:00"
+ "updated": "2026-12-23T10:47:12+08:00"
 }
