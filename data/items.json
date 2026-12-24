@@ -1,6 +1,485 @@
 {
  "items": [
   {
+   "id": "b173a1ad9f47",
+   "source_id": "fa",
+   "source": "漁業署",
+   "topic": "production",
+   "lang": "zh",
+   "priority": true,
+   "title": "「生命方舟」臺籍遠洋漁船化身公海守護者 漁業署頒獎表揚4艘漁船跨國救援有功 115-12-23",
+   "url": "https://www.fa.gov.tw/view.php?theme=Press_release&subtheme=&id=2284",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "法規"
+   ]
+  },
+  {
+   "id": "54ca0e214632",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-23 農業部水產試驗所海洋漁業組約用人員公開甄選1名",
+   "url": "https://www.tfrin.gov.tw/theme_data.php?theme=news&sub_theme=news_message&id=76311",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "養殖"
+   ]
+  },
+  {
+   "id": "2d73708d8198",
+   "source_id": "nissui",
+   "source": "日水 Nissui",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "ニッスイグループ、海洋事業の成長基盤を強化～日本海洋事業がニッスイマリン工業を完全子会社化～",
+   "url": "https://www.nissui.co.jp/news/20261223.html",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "冷凍食品",
+    "日本趨勢",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "51c66f88f3f5",
+   "source_id": "nichirei",
+   "source": "日冷 Nichirei",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "2026年12月23日 水力発電を活用したオフサイトコーポレートPPAを東海エリアの10拠点に導入",
+   "url": "https://www.nichirei.co.jp/news/2026/533.html",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "冷鏈",
+    "冷凍食品",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "a9ee321b2e52",
+   "source_id": "nichirei",
+   "source": "日冷 Nichirei",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "2026年12月23日 Circle新コンテンツ公開 ～MVVからひもとく、ニチレイグループのこれから～ Part 2",
+   "url": "https://circle.nichirei.co.jp/mvv-articles/197",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "冷鏈",
+    "冷凍食品",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "84a51d3782f0",
+   "source_id": "marubeni",
+   "source": "丸紅 Marubeni",
+   "topic": "production",
+   "lang": "ja",
+   "priority": false,
+   "title": "英国・洋上風力発電事業と長期電力購入契約を締結【SmartestEnergy】",
+   "url": "https://www.marubeni.com/jp/news/2026/group/00071.html",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "2a6edd88c6be",
+   "source_id": "toyosuisan",
+   "source": "東洋水產 Maruchan",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "「『パリパリ無限』×『サンエックスユニバース』コラボ 『やさいをたべよう！キャンペーン』」のお知らせ",
+   "url": "https://www.maruchan.co.jp/news_topics/entry/2026/12/post_20211220.html",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "a9b375c4d624",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "海水生態草蝦【優惠期間：12/24-12/27】",
+   "url": "https://www.green-n-safe.com/Products/Content?id=FEB0498TWCA",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安",
+    "水產"
+   ]
+  },
+  {
+   "id": "6ac8a82ef125",
+   "source_id": "greensafe",
+   "source": "GREEN & SAFE 永豐餘生技",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "清燉羊肉湯-山海樓聯名【優惠期間：12/24-12/27】",
+   "url": "https://www.green-n-safe.com/Products/Content?id=MEH0007ABCM",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "通路趨勢",
+    "食安"
+   ]
+  },
+  {
+   "id": "a71002b185bb",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月24日 05:00投稿 ＜重大ニュース＞物価高で「値上げ」ラッシュに 今年もサンマ、サケ、まき網など不振",
+   "url": "https://www.suikei.co.jp/archives/146368",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "2b4538fd9979",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "【お知らせ】年末年始の発行スケジュール",
+   "url": "https://www.suikei.co.jp/year-end-new-year-schedule",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "3e1c5588b08a",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月24日 05:00 投稿 2026年12月24日 05:00 投稿 飼料危機の中の熱戦、腕によりかけた７尾集結 長崎発「旨い本マグロまつり」品評会 国内の養殖クロマグロ生産量日本一の長崎県で１１日、第１４回長崎発「旨い本マグロまつり」長崎県クロマグロ品評会が開かれた。県内の海域から養殖業者が腕によりをかけて仕上げた６０キロ台中心の養殖クロマグ…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122400601_01&feature_id=499",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "89c5c86d3f5c",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "長崎発旨い本マグロまつり品評会特集２０２６ 国内の養殖クロマグロ生産量日本一の長崎県で１１日、第１４回長崎発「旨い本マグロまつり」長崎県クロマグロ品評会が開かれた。県内の海域から養殖業者が腕によりをかけて仕上げた６０キロ台中心の養殖クロマグ…",
+   "url": "https://www.suikei.co.jp/feature-news?feature_id=499",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "946e7543ecfc",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月24日 05:00 2026年12月24日 05:00 投稿 多良水産（対馬市） 久々の出品で最優秀賞、従業員の努力が実る",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122400601_02&feature_id=499",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "b9619615e3ef",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月24日 05:00 2026年12月24日 05:00 投稿 キーワードに「西の横綱」、優位性や独自性で発信 長崎県水産部・石田直也氏が講演・プレゼン",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122400601_03&feature_id=499",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "eb278920f943",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2026年12月24日 05:00 2026年12月24日 05:00 投稿 マグロ解体でクイズ、サク販売に長蛇の列 水産加工振興祭",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000026122400601_04&feature_id=499",
+   "date": "2026-12-24T08:00:06+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "1801183bc327",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "從IG曬穿搭到Facebook團購！14.8萬則網路討論揭Owala、Stanley的品牌水壺競爭策略",
+   "url": "https://www.foodnext.net/column/columnist/paper/6591220570",
+   "date": "2026-12-24T08:00:00+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "681fa5f0bfa2",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "Pantone2027年度代表色「水漾藍」登場！從機能飲品到食品包裝 藍綠色如何創造市場差異化？",
+   "url": "https://www.foodnext.net/science/additives/colorant/paper/6591220970",
+   "date": "2026-12-24T08:00:00+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "產品包裝"
+   ]
+  },
+  {
+   "id": "537e43709c54",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Asian fishmeal trade shifts as Peruvian supplies collapse",
+   "url": "https://www.undercurrentnews.com/2026/12/23/asian-fishmeal-trade-shifts-as-peruvian-supplies-collapse/",
+   "date": "2026-12-24T06:32:20+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "a11208864107",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Chinese eel giant Tianma’s debt crisis worsens as chairman’s shares attract no bids",
+   "url": "https://www.undercurrentnews.com/2026/12/23/chinese-eel-giant-tianmas-debt-crisis-worsens-as-chairmans-shares-attract-no-bids/",
+   "date": "2026-12-24T06:30:48+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "bda3b3fd6d01",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Nissui to reorganize marine units to target offshore wind, subsea cable contracts",
+   "url": "https://www.undercurrentnews.com/2026/12/23/nissui-to-reorganize-marine-units-to-target-offshore-wind-subsea-cable-contracts/",
+   "date": "2026-12-24T06:28:47+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "3f8a6b04e75c",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Canada delays British Columbia salmon farming ban until 2034",
+   "url": "https://www.undercurrentnews.com/2026/12/23/canada-delays-british-columbia-salmon-farming-ban-until-2034/",
+   "date": "2026-12-24T03:01:11+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "33be65d31adf",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "MSC grants Russian pollock fishery two-month certification extension amid US industry objection",
+   "url": "https://www.undercurrentnews.com/2026/12/23/msc-grants-russian-pollock-fishery-two-month-certification-extension-amid-us-industry-objection/",
+   "date": "2026-12-24T02:08:24+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "819843b81bd3",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US retail giant Costco argues ethical sourcing commitments are not guarantees in response to class-action suit",
+   "url": "https://www.undercurrentnews.com/2026/12/23/us-retail-giant-costco-argues-ethical-sourcing-commitments-are-not-guarantees-in-response-to-class-action-suit/",
+   "date": "2026-12-24T01:09:59+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "81447c67a6ae",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Norway salmon spot prices shoot up in traditional Christmas holiday chaos",
+   "url": "https://www.undercurrentnews.com/2026/12/23/norway-salmon-spot-prices-shoot-up-in-traditional-christmas-week-chaos/",
+   "date": "2026-12-24T00:50:02+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "051e9ab949a3",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US wholesale prices: Record Chilean salmon fillets overtake Norwegian; live lobster jumps again",
+   "url": "https://www.undercurrentnews.com/2026/12/23/us-wholesale-prices-record-chilean-salmon-fillets-overtake-norwegian-live-lobster-jumps-again/",
+   "date": "2026-12-24T00:32:27+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "bdda4daa4821",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "PE investment did not cause Arctic Fisheries to raise prices, Kotok asserts",
+   "url": "https://www.undercurrentnews.com/2026/12/23/pe-investment-did-not-cause-arctic-fisheries-to-raise-prices-kotok-asserts/",
+   "date": "2026-12-23T23:32:11+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "937d74665aa6",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Ecuador shrimp sector warns growing sales mask worsening production conditions",
+   "url": "https://www.undercurrentnews.com/2026/12/23/ecuador-shrimp-sector-warns-growing-sales-mask-worsening-production-conditions/",
+   "date": "2026-12-23T23:14:33+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "0a2f606e5428",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "味の素冷凍食品・フードロス削減「未来CYCLE」シリーズ第２弾、第３弾のケーキを生協宅配向けに",
+   "url": "https://frozenfoodpress.com/2026/12/23/ajinomoto-frozen-foods-mirai-cycle-2026/",
+   "date": "2026-12-23T16:18:29+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
    "id": "188e981fede7",
    "source_id": "japannewsbreak",
    "source": "日本即時快訊",
@@ -241,6 +720,38 @@
    "url": "https://www.foodnext.net/news/industry/paper/6611220368",
    "date": "2026-12-23T08:00:00+08:00",
    "first_seen": "2026-12-23T08:00:06+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "2f815029f17b",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "7-ELEVEN也能坐下來吃A5和牛火鍋！全台近4,000家門市火鍋專區累積營收破億元 台南首設「饗喫鍋火鍋BAR」",
+   "url": "https://www.foodnext.net/news/industry/paper/6731221251",
+   "date": "2026-12-23T08:00:00+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "c81e8d7c53ce",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "走進「二〇二六 師走」的熱力學實驗室：從−196°C液態氮麵糊到剖面控溫 拆解米其林一星「元一天婦羅」冬季菜單",
+   "url": "https://www.foodnext.net/column/columnist/paper/6591220770",
+   "date": "2026-12-23T08:00:00+08:00",
+   "first_seen": "2026-12-24T08:00:06+08:00",
    "tags": [
     "食安",
     "通路趨勢"
@@ -13342,88 +13853,88 @@
  ],
  "status": {
   "fa": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-23T10:47:12+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "tfrin": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-23T10:47:12+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
-   "count": 24,
+   "count": 23,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 9,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 5,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -13437,49 +13948,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 9,
+   "count": 11,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -13490,31 +14001,31 @@
   },
   "foodiedu": {
    "ok": true,
-   "how": "html",
-   "count": 11,
+   "how": "rss",
+   "count": 8,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "fae": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-23T10:47:12+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "tfda": {
    "ok": false,
@@ -13535,28 +14046,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "tfif": {
    "ok": false,
@@ -13570,22 +14081,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "dachan": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-23T10:47:12+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 23,
+   "error": null,
+   "at": "2026-12-24T08:00:06+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-23T10:47:12+08:00"
+   "at": "2026-12-24T08:00:06+08:00"
   }
  },
- "updated": "2026-12-23T10:47:12+08:00"
+ "updated": "2026-12-24T08:00:06+08:00"
 }
