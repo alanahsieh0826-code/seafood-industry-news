@@ -1,6 +1,265 @@
 {
  "items": [
   {
+   "id": "3473ba5f9d66",
+   "source_id": "toyosuisan",
+   "source": "東洋水產 Maruchan",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "「MARUCHAN QTTA 韓国風ロゼクリーム味」新発売のお知らせ",
+   "url": "https://www.maruchan.co.jp/news_topics/entry/2026/12/maruchanqtta_32.html",
+   "date": "2026-12-26T10:32:56+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "水產",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "a478761f4110",
+   "source_id": "toyosuisan",
+   "source": "東洋水產 Maruchan",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "「マルちゃんZUBAAAN! にんにく旨豚醤油 3食パック」新発売のお知らせ",
+   "url": "https://www.maruchan.co.jp/news_topics/entry/2026/12/zubaaan3_4.html",
+   "date": "2026-12-26T10:32:56+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "水產",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "b4c0d9553192",
+   "source_id": "foodiedu",
+   "source": "大享食育",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "【EP05】學校午餐進軍便利商店：一份鯖魚便當背後的故事 / 許嘉芸",
+   "url": "https://www.foodiedu.org/news/3269",
+   "date": "2026-12-26T10:32:56+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "食育",
+    "水產"
+   ]
+  },
+  {
+   "id": "c201fc837f0b",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "東京新宿水族館餐廳「新宿LIME」雪景下午茶12/27起開賣！1萬隻熱帶魚包圍，白色甜點6種＋鹹點2種附2小時Free Flow，每人4,000日圓",
+   "url": "https://japannewsbreak.com.tw/article/zxPOg9Xn/",
+   "date": "2026-12-26T09:10:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產"
+   ]
+  },
+  {
+   "id": "a0f902a0210d",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "名古屋「Piyorin 小雞布丁蛋糕」出遊到東京！2027/1/18～20新宿京王百貨店「元祖有名鐵路便當大會」限定3天，2隻一組「ぴよりんおでかけセット」1,200日圓",
+   "url": "https://japannewsbreak.com.tw/article/dCeMPBrF/",
+   "date": "2026-12-26T09:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "fc6526a283ce",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "仙台車站S-PAL仙台情人節快閃店1/29～2/14登場！年輪家、Fat Witch等9大品牌集結，在地水果樂園聯名限量奶油夾心",
+   "url": "https://japannewsbreak.com.tw/article/elVCy5OG/",
+   "date": "2026-12-26T09:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "8ff7ae189803",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "Flora Notis JILL STUART大丸札幌店2027/1/22開幕！招牌香氛「Iconic Bloom」全系列登場，消費滿額送試香",
+   "url": "https://japannewsbreak.com.tw/article/vTC9I5LP/",
+   "date": "2026-12-26T09:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "30c5012e66b6",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "長野佐久「佐久滑雪花園 PARADA」2027/1/1元旦限定！清晨5:30加開「日出纜椅」，登平尾山山頂看新年第一道曙光，還有暖呼呼山形芋煮",
+   "url": "https://japannewsbreak.com.tw/article/b2tIPSfl/",
+   "date": "2026-12-26T08:20:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "8d9489d6eccc",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本7-ELEVEN「1月15日草莓日」草莓甜點12/29起全日本陸續開賣！果肉增量20%甘王草莓牛奶冰沙、三層果肉冰棒「宛如甘熟草莓」登場",
+   "url": "https://japannewsbreak.com.tw/article/awG67DA8/",
+   "date": "2026-12-25T18:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "347d0601c80b",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "通販限定・数量限定の”贅沢ドリア”２品～ピエトロ『シェフの休日』シリーズ・１月４日発売",
+   "url": "https://frozenfoodpress.com/2026/12/25/pietro-2027-doria/",
+   "date": "2026-12-25T17:13:22+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "9cf3ba0747a9",
+   "source_id": "jfa",
+   "source": "日本水産庁",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "「日ロ漁業委員会第43回会議(日ロ地先沖合漁業交渉)」について",
+   "url": "https://www.jfa.maff.go.jp/j/press/kokusai/261225.html",
+   "date": "2026-12-25T15:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "水產",
+    "法規",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "00e0861e8da5",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "「龜之井酒店」2027/4/1進駐那須、箱根仙石原！2間溫泉飯店重新開幕，1/15開放預約，展望大浴場、自家源泉露天風呂客房",
+   "url": "https://japannewsbreak.com.tw/article/AXYoHzzD/",
+   "date": "2026-12-25T14:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "938176b9fbe5",
+   "source_id": "jfa",
+   "source": "日本水産庁",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "第4回海業推進全国協議会の開催及び参加者の募集について",
+   "url": "https://www.jfa.maff.go.jp/j/press/keikaku/261225.html",
+   "date": "2026-12-25T13:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "水產",
+    "法規",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "9b911ad63971",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《YURI!!! on ICE》10週年主題咖啡廳「VICTOR'S TABLE」2027年1月8日起東京銀座期間限定登場！維克托最愛的豬排丼、馬卡欽馬鈴薯沙拉都吃得到",
+   "url": "https://japannewsbreak.com.tw/article/IloY26fV/",
+   "date": "2026-12-25T12:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "81e140bdab02",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "東京池袋大都會大飯店「Suica企鵝草莓甜點自助餐」2027/2/20・21・23登場！約20種飯店草莓甜點吃到飽，最終場Suica企鵝也現身",
+   "url": "https://japannewsbreak.com.tw/article/wJORvcqF/",
+   "date": "2026-12-25T11:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "28243853a698",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "吉伊卡哇燒冬季限定再加碼！風獅爺「黑糖奶油」、古本屋「牛奶奶油」2027年1月12日起橫濱・幕張・名古屋門市登場",
+   "url": "https://japannewsbreak.com.tw/article/XrBxUy7l/",
+   "date": "2026-12-25T11:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "f8d0acc438ff",
    "source_id": "nissui",
    "source": "日水 Nissui",
@@ -442,6 +701,23 @@
    "tags": [
     "食安",
     "通路趨勢"
+   ]
+  },
+  {
+   "id": "543e0aeeae3e",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "收購案接連破局、外送成本增加！foodpanda如何突破價格競爭、尋找成熟市場的新成長動能？",
+   "url": "https://www.foodnext.net/news/industry/paper/6471221582",
+   "date": "2026-12-25T08:00:00+08:00",
+   "first_seen": "2026-12-26T10:32:56+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢",
+    "原料行情"
    ]
   },
   {
@@ -14688,84 +14964,84 @@
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "tfrin": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 23,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 9,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 5,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -14779,49 +15055,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 9,
+   "count": 7,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -14835,28 +15111,28 @@
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "fae": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "tfda": {
    "ok": false,
@@ -14877,28 +15153,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "welabar": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "tfif": {
    "ok": false,
@@ -14912,22 +15188,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "dachan": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-25T10:43:37+08:00"
+   "at": "2026-12-26T10:32:56+08:00"
   }
  },
- "updated": "2026-12-25T10:43:37+08:00"
+ "updated": "2026-12-26T10:32:56+08:00"
 }
