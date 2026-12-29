@@ -1,6 +1,378 @@
 {
  "items": [
   {
+   "id": "b82a42eb2122",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-28 氣候振盪影響跨洋洄游 水試所解密歐洲鰻輸送路徑",
+   "url": "https://www.tfrin.gov.tw/theme_data.php?theme=news&sub_theme=news&id=76313",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "養殖"
+   ]
+  },
+  {
+   "id": "318c8b5805ac",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-17 報告：暖化與超強聖嬰推升海溫，全球珊瑚將迎第5次大規模白 化",
+   "url": "https://www.tfrin.gov.tw/redirect_link.php?theme=news&sub_theme=feed&id=76316",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "養殖"
+   ]
+  },
+  {
+   "id": "b3c2e7d08a4d",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-17 用行動改寫海洋未來！揭露違法底拖網事證、推動海洋庇護區， 2026 臺灣海洋保育成果",
+   "url": "https://www.tfrin.gov.tw/redirect_link.php?theme=news&sub_theme=feed&id=76314",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "養殖"
+   ]
+  },
+  {
+   "id": "5609cf210406",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-17 暖冬衝擊烏魚子產季減產3成，進口貨壓價格難漲漁民心淌血",
+   "url": "https://www.tfrin.gov.tw/redirect_link.php?theme=news&sub_theme=feed&id=76315",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "養殖",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "1bcfa41aaa04",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-16 台南「蚵」以這樣做，廢棄蚵棚成再生竹複合材料器皿",
+   "url": "https://www.tfrin.gov.tw/redirect_link.php?theme=news&sub_theme=feed&id=76318",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "養殖"
+   ]
+  },
+  {
+   "id": "4ae5bb8046d6",
+   "source_id": "tfrin",
+   "source": "水試所",
+   "topic": "production",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-12-16 小琉球漁港變天然水族箱，「一魚驚醒夢中人」超紓壓",
+   "url": "https://www.tfrin.gov.tw/redirect_link.php?theme=news&sub_theme=feed&id=76317",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "養殖"
+   ]
+  },
+  {
+   "id": "71be03c4ea9b",
+   "source_id": "nichirei",
+   "source": "日冷 Nichirei",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "2026年12月28日 主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+   "url": "https://www.nichirei.co.jp/ir/news/2026/t_in317.html",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "冷鏈",
+    "冷凍食品",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "5fc668204f93",
+   "source_id": "fae",
+   "source": "食農教育 (農業部)",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "115-09-03~115-12-31 沂峰生態農莊｜五感體驗與客家風情農莊巡禮 花蓮縣 農村發展及水土保持署",
+   "url": "https://fae.moa.gov.tw/theme_data.php?theme=news&sub_theme=event_info&id=31180",
+   "date": "2026-12-29T08:00:07+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "食育"
+   ]
+  },
+  {
+   "id": "cb2dfd913739",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "柑橘、香草供應不穩牽動食品配方！從天然香料調配到發酵技術 原料大廠如何維持風味一致性？",
+   "url": "https://www.foodnext.net/science/machining/paper/6971219335",
+   "date": "2026-12-29T08:00:00+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "c9baa0091310",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan backs $371m land-based salmonid target with subsidies, loans",
+   "url": "https://www.undercurrentnews.com/2026/12/28/japan-backs-371m-land-based-salmonid-target-with-subsidies-loans/",
+   "date": "2026-12-29T07:03:26+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "b163dbf5925e",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Japan proposes record $2.3bn fisheries budget as production falls, costs soar",
+   "url": "https://www.undercurrentnews.com/2026/12/28/japan-proposes-record-2-3bn-fisheries-budget-as-production-falls-costs-soar/",
+   "date": "2026-12-29T07:02:21+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "ebe61bebfe8d",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "審査員5氏の試食審査会場に潜入～第3回「日本全国！ご当地冷凍食品大賞」",
+   "url": "https://frozenfoodpress.com/2026/12/28/gotouchi-shinsa-2026/",
+   "date": "2026-12-29T06:00:30+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "6c9595ec8a1f",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Ecuadorian shrimp farmers to cut stocking in 2027 as prices hit 18-year lows, CNA says",
+   "url": "https://www.undercurrentnews.com/2026/12/28/ecuadorian-shrimp-farmers-to-cut-stocking-in-2027-as-prices-hit-18-year-lows-cna-says/",
+   "date": "2026-12-29T00:42:06+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "b9741d808ee8",
+   "source_id": "mirai",
+   "source": "未來流通研究所",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【DataCube】台灣整體電商「食品銷售佔比」衝上TOP 2",
+   "url": "https://www.mirai.com.tw/food-sales-rise-to-become-the-second-largest-category-in-taiwan-e-commerce/",
+   "date": "2026-12-29T00:36:13+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "通路趨勢",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "828033a4b07d",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Umios sticks to 1.0x leverage target amid $900m High Liner takeover",
+   "url": "https://www.undercurrentnews.com/2026/12/28/umios-sticks-to-1-0x-leverage-target-amid-900m-high-liner-takeover/",
+   "date": "2026-12-29T00:11:21+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "0195d386960a",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "China wholesale shellfish prices: Lobster, crab rise across board ahead of New Year holiday",
+   "url": "https://www.undercurrentnews.com/2026/12/28/china-wholesale-shellfish-prices-lobster-and-crab-prices-rise-across-the-board-ahead-of-new-year/",
+   "date": "2026-12-28T23:36:17+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "e2cc3ce692e4",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US state appeals court upholds Rodger May’s control over Peter Pan assets",
+   "url": "https://www.undercurrentnews.com/2026/12/28/us-state-appeals-court-upholds-rodger-mays-control-over-peter-pan-assets/",
+   "date": "2026-12-28T23:02:03+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "2bf2e6884f01",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "2027 US seafood market X-factors: Whitefish relief is coming, just not on time",
+   "url": "https://www.undercurrentnews.com/2026/12/28/2027-us-seafood-market-x-factors-whitefish-relief-is-coming-just-not-on-time/",
+   "date": "2026-12-28T22:37:57+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "3c0f3b880186",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "2027 US seafood market X-factors: Shrimp importers to be caught between record-low prices, new tariff threat",
+   "url": "https://www.undercurrentnews.com/2026/12/28/2027-us-seafood-market-x-factors-shrimp-importers-to-be-caught-between-record-low-prices-new-tariff-threat/",
+   "date": "2026-12-28T22:24:30+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "d92f77846d12",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Major US foodservice distributor’s seafood program founder retires",
+   "url": "https://www.undercurrentnews.com/2026/12/28/major-us-foodservice-distributors-seafood-program-founder-retires/",
+   "date": "2026-12-28T20:51:37+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "00f07cecc403",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Scottish land-based shrimp farmer plots 2027 expansion as demand outstrips supply",
+   "url": "https://www.undercurrentnews.com/2026/12/28/scottish-land-based-shrimp-farmer-plots-2027-expansion-as-demand-outstrips-supply/",
+   "date": "2026-12-28T17:33:24+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "a54ddedf7aba",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "「どこにも負けない町中華」、大阪王将の新モデル店1号店は外食事業・食品事業の両輪経営を活かして",
+   "url": "https://frozenfoodpress.com/2026/12/28/osaka-ohsho-machi-chuka-new-shop/",
+   "date": "2026-12-28T16:37:30+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "e46039f83307",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "🫛 ただ混ぜるだけ～♪ 冷凍グリーンピースが主役のタルタル風【うめたま食堂の冷凍野菜日和】その18",
+   "url": "https://frozenfoodpress.com/2026/12/26/umetama-18/",
+   "date": "2026-12-28T13:24:24+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
    "id": "5415e07b45e5",
    "source_id": "nissui",
    "source": "日水 Nissui",
@@ -370,6 +742,22 @@
    "url": "https://www.foodnext.net/science/machining/paper/6351220899",
    "date": "2026-12-28T08:00:00+08:00",
    "first_seen": "2026-12-28T08:00:06+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "64c4fc340023",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "餐飲業不能再靠員工忍耐來維持顧客滿意度！從土城麥當勞員工遭潑飲料事件看勞動尊嚴與缺工困境",
+   "url": "https://www.foodnext.net/column/columnist/paper/6971221732",
+   "date": "2026-12-28T08:00:00+08:00",
+   "first_seen": "2026-12-29T08:00:07+08:00",
    "tags": [
     "食安",
     "通路趨勢"
@@ -15638,88 +16026,88 @@
  ],
  "status": {
   "fa": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-28T10:18:20+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "tfrin": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-28T10:18:20+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 23,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 9,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 6,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -15733,49 +16121,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 2,
+   "count": 4,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -15786,31 +16174,31 @@
   },
   "foodiedu": {
    "ok": true,
-   "how": "html",
-   "count": 12,
+   "how": "rss",
+   "count": 8,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "fae": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-28T10:18:20+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 25,
+   "error": null,
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "tfda": {
    "ok": false,
@@ -15831,28 +16219,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "tfif": {
    "ok": false,
@@ -15866,22 +16254,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "dachan": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error timed out>",
-   "at": "2026-12-28T10:18:20+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 23,
+   "error": null,
+   "at": "2026-12-29T08:00:07+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-28T10:18:20+08:00"
+   "at": "2026-12-29T08:00:07+08:00"
   }
  },
- "updated": "2026-12-28T10:18:20+08:00"
+ "updated": "2026-12-29T08:00:07+08:00"
 }
