@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "03e884ff4fd0",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "新潟NINOX Snow Park 12/30開滑！新潟市開車約60分鐘，週五・週六夜間滑雪最晚到22點，每週三女性1日券半價2,600日圓",
+   "url": "https://japannewsbreak.com.tw/article/ng7Xs0lh/",
+   "date": "2026-12-30T09:00:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "48bf7314cd55",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "東京老字號船橋屋2027新年限定！1/1～1/3龜戶天神前本店內用「迎春葛餅」「迎春餡蜜」，丹波黑豆＋金箔配屋久島無農藥綠茶，各1,500日圓",
+   "url": "https://japannewsbreak.com.tw/article/iWkhbZHR/",
+   "date": "2026-12-30T08:10:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "食安"
+   ]
+  },
+  {
    "id": "62ceb4591fba",
    "source_id": "fa",
    "source": "漁業署",
@@ -243,6 +276,87 @@
    ]
   },
   {
+   "id": "6a6491193880",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "札幌LeTAO冰淇淋蛋糕專賣店「GLACIEL」1/2起新聖代「抹茶莓果」登場！覆盆子雪酪×抹茶冰淇淋，白玉、紅豆卡士達、柚子果凍層層疊，1杯2,090日圓",
+   "url": "https://japannewsbreak.com.tw/article/YtVf6mjB/",
+   "date": "2026-12-29T16:06:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "71a8ec87223e",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "鎌倉甜點店「西鎌倉 Les Choux」草莓祭2027/1/4起登場！粉紅草莓蛋糕、草莓滿滿蛋糕捲、草莓塔3款季節限定新登場",
+   "url": "https://japannewsbreak.com.tw/article/ITfj1S6n/",
+   "date": "2026-12-29T13:10:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "14eb97af5471",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "北海道ROYCE'羊年限定「生巧克力塔」2027/1/1起8家附設麵包坊直營店開賣！可愛綿羊圖案迎新年，新千歲機場ROYCE' Chocolate World也買得到",
+   "url": "https://japannewsbreak.com.tw/article/C4u3ikSB/",
+   "date": "2026-12-29T13:00:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "030ef05e25af",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "宮城草莓園「MIGAKI FARM」2027/1/2開園！2款「ミガキイチゴ」招牌聖代登場，45分鐘採草莓方案新增香草冰淇淋配料",
+   "url": "https://japannewsbreak.com.tw/article/K2KlUIPL/",
+   "date": "2026-12-29T13:00:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "dba75de9c43c",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "大阪章魚燒「道頓堀KUKURU」×青森睡魔燈籠！睡魔師北村麻子打造「ねぶたこ」看板12/22登場梅田エキマルシェ大阪ウメスト店，1/11前拍照上傳X抽免費章魚燒",
+   "url": "https://japannewsbreak.com.tw/article/VzAfPRcn/",
+   "date": "2026-12-29T12:42:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產"
+   ]
+  },
+  {
    "id": "b4bf273cb6eb",
    "source_id": "foodiedu",
    "source": "大享食育",
@@ -346,6 +460,54 @@
    "first_seen": "2026-12-29T12:21:57+08:00",
    "tags": [
     "食育"
+   ]
+  },
+  {
+   "id": "4a613d45ffe0",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "福岡可頌名店「三日月屋」首度推出福袋！2027年1/2起小倉・博多2門市限定，價值4,500日圓的新春組合只要3,000日圓，各店限量30個",
+   "url": "https://japannewsbreak.com.tw/article/UBC6jVG1/",
+   "date": "2026-12-29T12:00:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "2e15414ee2e5",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "神戶舞子「L'atelier KOBE」法國傳統國王派2027/1/8～1/31限定開賣！直徑15cm附王冠與動物小瓷偶，2,200日圓",
+   "url": "https://japannewsbreak.com.tw/article/dV3d9inx/",
+   "date": "2026-12-29T11:51:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "ecdaa8e61375",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "名古屋「熱呼呼！烤地瓜祭NAGOYA」2027/1/9～11久屋大通公園登場！名古屋萬豪酒店×メ～テレ吉祥物「ウルフィ」聯名地瓜甜點，會場限定各660日圓",
+   "url": "https://japannewsbreak.com.tw/article/4rX54A26/",
+   "date": "2026-12-29T11:50:00+08:00",
+   "first_seen": "2026-12-30T10:56:00+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
    ]
   },
   {
@@ -16616,88 +16778,88 @@
  ],
  "status": {
   "fa": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "tfrin": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
    "count": 23,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 9,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "lopia": {
-   "ok": false,
-   "how": "",
-   "count": 0,
-   "error": "<urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
-   "at": "2026-12-30T08:00:05+08:00"
+   "ok": true,
+   "how": "html",
+   "count": 6,
+   "error": null,
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -16711,49 +16873,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
    "count": 8,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -16763,32 +16925,32 @@
    "at": "2026-12-16T08:24:17+08:00"
   },
   "foodiedu": {
-   "ok": true,
-   "how": "rss",
-   "count": 8,
+   "ok": false,
+   "how": "html",
+   "count": 0,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "fae": {
-   "ok": true,
-   "how": "html",
-   "count": 25,
-   "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "ok": false,
+   "how": "",
+   "count": 0,
+   "error": "<urlopen error timed out>",
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "tfda": {
    "ok": false,
@@ -16809,28 +16971,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "tfif": {
    "ok": false,
@@ -16844,22 +17006,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "dachan": {
    "ok": true,
    "how": "html",
    "count": 23,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-30T08:00:05+08:00"
+   "at": "2026-12-30T10:56:00+08:00"
   }
  },
- "updated": "2026-12-30T08:00:05+08:00"
+ "updated": "2026-12-30T10:56:00+08:00"
 }
