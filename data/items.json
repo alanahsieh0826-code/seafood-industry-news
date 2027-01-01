@@ -1,6 +1,570 @@
 {
  "items": [
   {
+   "id": "b063847b8f6f",
+   "source_id": "zengyoren",
+   "source": "JF全漁連",
+   "topic": "production",
+   "lang": "ja",
+   "priority": false,
+   "title": "2027.01.01 JF全漁連会長 2027年「新年のご挨拶」",
+   "url": "https://www.zengyoren.or.jp/news/press_20270101/",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "7fb5f4e930e0",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "経営 2027年1月1日 05:00 投稿 ＜記者座談会＞①資源 直面する危機、宝探しで克服を 人工知能（ＡＩ）の目覚ましい進化と普及に目を奪われがちだが、人間そのものが別なる存在へと進化を遂げたわけではない。今も昔も日々の食事なしには決して生きられず、素材となる農林水産物、それらを育む海と…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100101_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "e637e3fbbfaa",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2027年1月1日 05:00 投稿 2027年1月1日 05:00 投稿 ＜年頭所感＞農林水産大臣 武部新氏 海洋環境変化への対応進める 明けましておめでとうございます。 令和９年の新春を迎え、皆様の御健勝をお祈りいたしますとともに、我が国農林水産業及び農山漁村の一層の発展に向けて所感の一端を申し述べ、年頭の御挨拶とさせていただきま…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100101_02&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "64655d11314f",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2027年1月1日 05:00 投稿 2027年1月1日 05:00 投稿 海面養殖と陸上養殖の行方 二者択一でなく「ハイブリッド型」に活路 双方に伴走するニチモウに聞く 海洋環境の激変や天然漁獲量の減少を背景に、日本の食卓を支える養殖業の重要性がかつてなく高まっている。一方で、国内養殖の主力を担う「海面養殖」は高水温や人手不足という構造的な壁に直面し、国策として脚…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100201_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "9467b8bdb8f3",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2027年1月1日 05:00 投稿 2027年1月1日 05:00 投稿 ２１００年も魚は獲れるか、科学で導く２１００年のマイワシ予測 年々の凸凹はあるにせよ、古来、日本周辺では“当たり前のように”魚が獲れていた。ただ、昨今は不漁のニュースが先行していて「このまますべての魚が消えていくのではないか？」という印象さえ受ける。１００年…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100401_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "8bc2c28e6960",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2027年1月1日 05:00 投稿 2027年1月1日 05:00 投稿 流通・加工インフラを壊さず維持する重要性 浦和栄助東京都水産物卸売業者協会専務の分析にみる 水産資源を管理して増やし将来にわたり持続的に利用していこうとする動きに異を唱える人はいない。論争になるのはいつだって増やし方だ。減少し始めた資源を獲り続ける漁師が絶対悪だと決めつけて禁漁だ、休業補…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100501_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "a1c8ae2219bc",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2027年1月1日 05:00 投稿 2027年1月1日 05:00 投稿 ＜貿易＞買い負けから「日本外し」も 限界超えて撤退相次ぐ 無理に買えば異次元の高値 最近の食品スーパーの魚売場は、イカやタコは切り刻まれて原形を成さず、サバやサケの切身も４分の１カットが目立ってきた。明太子やカズノコは切れ子ばかりで、イクラは小粒過ぎて値段に合わない。円安が限度を…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010101001_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "f3f9bf9e0b60",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "2027年1月1日 05:00 投稿 2027年1月1日 05:00 投稿 「俺たちは、獲れない時代の漁師」 逆境にもしなやかに適応、海の変化に向き合う若手沿岸漁業者",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100801_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "45d368807ab0",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "＜貿易＞冷サバ 消費減退下でキロ１１００円台突入 2027年1月1日 #スイケイマーケット #特集：新年号特集２０２７",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010101101_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "589ac72b75d0",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "ＲＡＳは国産化で費用軽減カギに 比較からみえた課題と可能性 2027年1月1日 #特集：新年号特集２０２７ #陸上養殖 ▶ から読む ――海面養殖側でも、今後生き残っていくためには、どのような変革が必要になりますか。 小規模な個人経営では省力化投資が難しいため、今後は生産者同士が協力する「協業化」や、漁協が取りまとめ…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100301_01&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "5a958d2c4c8e",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "＜記者座談会＞③養殖 「魚でつくる」養殖に限界 問われる大規模陸養 2027年1月1日 #特集：新年号特集２０２７ #陸上養殖 ▶ から読む ――養殖業についてはどうか。 記者Ｂ 水産庁は養殖業成長産業化戦略で増産を掲げている。しかし現実的に漁場拡大は簡単ではない。従来の沿岸だけでなく、沖合養殖も話題になるが、経費が高くて収…",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010100601_02&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢"
+   ]
+  },
+  {
+   "id": "daeb692b0984",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "＜貿易＞冷凍スリ身 白身不足と中東情勢で新物も続騰 2027年1月1日 #タラ類 #中東情勢 #特集：新年号特集２０２７",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010101001_04&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "bb9fa9ee05de",
+   "source_id": "suikei",
+   "source": "日刊水產",
+   "topic": "production",
+   "lang": "ja",
+   "priority": true,
+   "title": "＜貿易＞マグロ 生産に見合う外貨、消費に急ブレーキ 2027年1月1日 #マグロ類 #中東情勢 #特集：新年号特集２０２７",
+   "url": "https://www.suikei.co.jp/single?news_code=OK0000027010101001_05&feature_id=503",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情",
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "626e45c35514",
+   "source_id": "tycg-food",
+   "source": "桃園市食安 教育訓練",
+   "topic": "edu",
+   "lang": "zh",
+   "priority": false,
+   "title": "政府網站資料開放宣告",
+   "url": "https://www.tycg.gov.tw/ch/main.jsp?prg=ap/artsublink.jsp&dataserno=201603290001&maintitle=%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A",
+   "date": "2027-01-01T11:03:57+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "食安",
+    "教育訓練"
+   ]
+  },
+  {
+   "id": "37251a616621",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【食驗室點評】胡媽媽灶腳「黃金貝雞絲寶」海陸雙蛋白質、開封即食方便備餐！油汁比例與雞絲口感仍有改善空間",
+   "url": "https://www.foodnext.net/news/newssafe/paper/6471221182",
+   "date": "2027-01-01T08:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "7b60add12f73",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "比利時調溫巧克力「GRAND PLACE」2027情人節系列1/4起日本百貨公司登場！無酒精9種「Mini Truffe」、和風花紋新作「Baton Chocolat」",
+   "url": "https://japannewsbreak.com.tw/article/LotJ9Ewe/",
+   "date": "2027-01-01T08:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "1341d98af8bf",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "藝伎咖啡、COE得獎豆入袋！The Boost Coffee「2027新春福袋」1月1日～8日官網限量80組，3,980日圓起",
+   "url": "https://japannewsbreak.com.tw/article/eWn5QEg6/",
+   "date": "2027-01-01T07:45:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "45687b3e929a",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "滋賀名物「近江ちゃんぽん亭」2027年1月1日起推新年限定「年明けちゃんぽん」！2尾大炸蝦天婦羅＋羊年魚板，日本全國門市限量開賣",
+   "url": "https://japannewsbreak.com.tw/article/3o2Fca6V/",
+   "date": "2027-01-01T07:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產"
+   ]
+  },
+  {
+   "id": "faf799154d6e",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "PUMA 2027年1月1日宣布 SEVENTEEN JEONGHAN（淨漢）出任亞太區品牌大使！首波「SUEDE CLASSIC」形象廣告在首爾街頭拍攝",
+   "url": "https://japannewsbreak.com.tw/article/nw2nxRfG/",
+   "date": "2027-01-01T07:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "bb5152d1e08a",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US approves limited New England shrimp harvest for 2027",
+   "url": "https://www.undercurrentnews.com/2026/12/31/us-approves-limited-new-england-shrimp-harvest-for-2027/",
+   "date": "2027-01-01T00:14:18+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "e325584eee65",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "China’s tariff relief for more Canadian seafood kicks in New Year’s Day",
+   "url": "https://www.undercurrentnews.com/2026/12/31/chinas-tariff-relief-for-more-canadian-seafood-kicks-in-new-years-day/",
+   "date": "2027-01-01T00:06:35+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "a450e9bf79be",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Seafood certification overhaul to accelerate in 2027, industry faces rising compliance burden",
+   "url": "https://www.undercurrentnews.com/2026/12/31/seafood-certification-overhaul-to-accelerate-in-2027-industry-faces-rising-compliance-burden/",
+   "date": "2026-12-31T23:58:45+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "ab59476c1ff2",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Strong Rawson catches brighten outlook for Argentina’s red shrimp sector in 2027",
+   "url": "https://www.undercurrentnews.com/2026/12/31/strong-rawson-catches-brighten-outlook-for-argentinas-red-shrimp-sector-in-2027/",
+   "date": "2026-12-31T23:21:40+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "30c25e3e8958",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Industry veteran Emily Stavis retires after more than 40 years",
+   "url": "https://www.undercurrentnews.com/2026/12/31/industry-veteran-emily-stavis-retires-after-more-than-40-years/",
+   "date": "2026-12-31T23:05:17+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "2fbbb9c24ab4",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《無職轉生》手遊「クロエコ」跨年活動12/29起開跑！期間限定★5洛琪希登場，1/1起登入3天領魔石9,000個、福袋限時開賣",
+   "url": "https://japannewsbreak.com.tw/article/sAmEPfE3/",
+   "date": "2026-12-31T23:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "711cffefb378",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "The Market Current: Pacific cod prices hit record highs as quota cuts tighten supply",
+   "url": "https://www.undercurrentnews.com/2026/12/31/the-market-current-pacific-cod-prices-hit-record-highs-as-quota-cuts-tighten-supply/",
+   "date": "2026-12-31T22:16:23+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "1e76d1f7e483",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "Canadian trout farmer to expand with investment from Weston family firm",
+   "url": "https://www.undercurrentnews.com/2026/12/31/canadian-trout-farmer-to-expand-with-investment-from-weston-family-firm/",
+   "date": "2026-12-31T22:12:03+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "aecb7c3bb3c5",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US seafood processors wary of trawl skeptic vying for Alaska fish and game commissioner",
+   "url": "https://www.undercurrentnews.com/2026/12/31/us-seafood-processors-wary-of-trawl-skeptic-vying-for-alaska-fish-and-game-commissioner/",
+   "date": "2026-12-31T22:02:31+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "0d2273f7053d",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "US finds no dumping by 2 Indonesian shrimp exporters in preliminary review",
+   "url": "https://www.undercurrentnews.com/2026/12/31/us-finds-no-dumping-by-2-indonesian-shrimp-exporters-in-preliminary-review/",
+   "date": "2026-12-31T22:00:40+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "926da57f3551",
+   "source_id": "undercurrent",
+   "source": "Undercurrent News",
+   "topic": "production",
+   "lang": "en",
+   "priority": true,
+   "title": "2027 US seafood market X-factors: Wild Alaska salmon’s EU CATCH challenge",
+   "url": "https://www.undercurrentnews.com/2026/12/31/2027-us-seafood-market-x-factors-wild-alaska-salmons-eu-catch-challenge/",
+   "date": "2026-12-31T21:52:19+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "水產",
+    "原料行情"
+   ]
+  },
+  {
+   "id": "21b0657e847f",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "東京銀座12/8新開幕！訪日旅客專屬高級海鮮丼「Tokyo Sushi Bowl」2號店，豐洲進貨未冷凍黑鮪魚，開幕同步取得清真認證",
+   "url": "https://japannewsbreak.com.tw/article/jQuQSkWu/",
+   "date": "2026-12-31T12:24:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "1f7f48801992",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "札幌名店「えびそば一幻」監修！關東「つけめんTETSU」1/1～1/14新春限定「濃厚鮮蝦沾麵」，甜蝦黃金比例湯頭1,490日圓",
+   "url": "https://japannewsbreak.com.tw/article/XZQ9Slvl/",
+   "date": "2026-12-31T11:30:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢",
+    "水產"
+   ]
+  },
+  {
+   "id": "84627282e654",
+   "source_id": "frozenfoodpress",
+   "source": "冷凍食品新聞 Frozen Food Press",
+   "topic": "processing",
+   "lang": "ja",
+   "priority": false,
+   "title": "2026 家庭用冷凍食品新商品ベストテン～バラエティが拡がったなぁと実感する年末",
+   "url": "https://frozenfoodpress.com/2026/12/28/2026-best-10/",
+   "date": "2026-12-31T11:00:08+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "冷凍食品",
+    "冷鏈"
+   ]
+  },
+  {
+   "id": "d9ab9eee960e",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "日本夾娃娃機專賣店「Everyday」12/31起推出新景品「秘密寶石箱」！1次100日圓挑戰夾真正的天然寶石，埼玉3家門市寒假親子同樂",
+   "url": "https://japannewsbreak.com.tw/article/VArV5X59/",
+   "date": "2026-12-31T11:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "57aeaba9f279",
    "source_id": "foodiedu",
    "source": "大享食育",
@@ -238,6 +802,38 @@
    ]
   },
   {
+   "id": "9c768f5086b9",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "餐飲品牌遇到奧客就該提告嗎？採取法律行動前必須評估的3大品牌風險",
+   "url": "https://www.foodnext.net/column/columnist/paper/6591222875",
+   "date": "2026-12-31T08:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
+   "id": "53c655615912",
+   "source_id": "foodnext",
+   "source": "食力",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": true,
+   "title": "【食驗室點評】INCOSDA「咖啡方塊酥」開袋咖啡香濃郁！餅體偏硬偏乾 少了傳統方塊酥的層層酥鬆感",
+   "url": "https://www.foodnext.net/news/newssafe/paper/6971220437",
+   "date": "2026-12-31T08:00:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "食安",
+    "通路趨勢"
+   ]
+  },
+  {
    "id": "b5cd964c700f",
    "source_id": "japannewsbreak",
    "source": "日本即時快訊",
@@ -414,6 +1010,22 @@
    "tags": [
     "水產",
     "原料行情"
+   ]
+  },
+  {
+   "id": "862b79a5fc1b",
+   "source_id": "japannewsbreak",
+   "source": "日本即時快訊",
+   "topic": "sales",
+   "lang": "zh",
+   "priority": false,
+   "title": "《絕區零》3.5版本「在我們的時代裡」2027年1月13日上線！S級新代理人塞西莉亞、休琪登場，總額66億菲林瓜分活動同步開跑",
+   "url": "https://japannewsbreak.com.tw/article/aX81fm27/",
+   "date": "2026-12-30T20:22:00+08:00",
+   "first_seen": "2027-01-01T11:03:57+08:00",
+   "tags": [
+    "日本趨勢",
+    "通路趨勢"
    ]
   },
   {
@@ -17383,23 +17995,6 @@
     "法規",
     "日本趨勢"
    ]
-  },
-  {
-   "id": "071732859fcb",
-   "source_id": "jfa",
-   "source": "日本水産庁",
-   "topic": "production",
-   "lang": "ja",
-   "priority": true,
-   "title": "令和8年度我が国周辺水域の水産資源に関する評価結果が公表されました（カタクチイワシ、ズワイガニ、スケトウダラ、マダラ、サワラ、ヒラメ、マダイ、イカナゴ）",
-   "url": "https://www.jfa.maff.go.jp/j/press/sigen/261002.html",
-   "date": "2026-10-02T13:00:00+08:00",
-   "first_seen": "2026-12-15T20:15:51+08:00",
-   "tags": [
-    "水產",
-    "法規",
-    "日本趨勢"
-   ]
   }
  ],
  "status": {
@@ -17408,84 +18003,84 @@
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "tfrin": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "jfa": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "norway": {
    "ok": true,
    "how": "html",
    "count": 13,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "umios": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "nissui": {
    "ok": true,
    "how": "html",
-   "count": 23,
+   "count": 21,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "nichirei": {
    "ok": true,
    "how": "html",
    "count": 9,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "marubeni": {
    "ok": true,
    "how": "html",
    "count": 22,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "toyosuisan": {
    "ok": true,
    "how": "html",
    "count": 18,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "kyokuyo": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "aeon": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "lopia": {
    "ok": true,
    "how": "html",
    "count": 6,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "pxmart": {
    "ok": false,
@@ -17499,49 +18094,49 @@
    "how": "html",
    "count": 15,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "undercurrent": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "zengyoren": {
    "ok": true,
    "how": "html",
    "count": 17,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "suikei": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "suisankai": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "fish1996": {
    "ok": true,
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "foodnext": {
    "ok": true,
    "how": "rss",
-   "count": 13,
+   "count": 11,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "agriharvest": {
    "ok": false,
@@ -17555,28 +18150,28 @@
    "how": "html",
    "count": 12,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "fae": {
    "ok": false,
    "how": "",
    "count": 0,
    "error": "<urlopen error timed out>",
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "aquadf": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "osakana": {
    "ok": true,
    "how": "rss",
    "count": 5,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "tfda": {
    "ok": false,
@@ -17597,28 +18192,28 @@
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "japannewsbreak": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "welabar": {
    "ok": true,
    "how": "rss",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "frozenfoodpress": {
    "ok": true,
    "how": "rss",
    "count": 10,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "tfif": {
    "ok": false,
@@ -17632,22 +18227,22 @@
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "dachan": {
    "ok": true,
    "how": "html",
    "count": 23,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   },
   "greensafe": {
    "ok": true,
    "how": "html",
    "count": 25,
    "error": null,
-   "at": "2026-12-31T10:57:32+08:00"
+   "at": "2027-01-01T11:03:57+08:00"
   }
  },
- "updated": "2026-12-31T10:57:32+08:00"
+ "updated": "2027-01-01T11:03:57+08:00"
 }
